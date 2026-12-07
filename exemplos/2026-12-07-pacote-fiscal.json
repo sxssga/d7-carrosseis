@@ -1,0 +1,45 @@
+{
+ "slug": "pacote-fiscal",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">ajuste</div><div class=\"chip\" style=\"top:250px;right:96px\">R$ 78,4 bi em 2027</div><div class=\"chip w\" style=\"top:470px;left:96px\">teto de 1,8% ao ano</div>",
+   "corpo": "<h1><span class=\"a\">O governo quer cortar<br>R$ 78 bilhões.</span><br>Veja de onde<br>sai o dinheiro.</h1><div class=\"lead\">O novo pacote fiscal saiu hoje. <b>O que corta, quem paga mais imposto</b> e o que muda para você, em 7 slides.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O tamanho do pacote</div><div class=\"huge\">78 bi</div><div class=\"lead\" style=\"margin-top:14px\">de reais a menos em despesas em 2027.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>R$ 297,8 bilhões até 2030</h3><p>É a soma dos cortes previstos para os próximos quatro anos.</p></div><div class=\"card\">{{ic:coin}}<h3>Cerca de R$ 20 bi em impostos</h3><p>É o que os tributos novos devem render por ano, além dos cortes.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">regra</div>",
+   "corpo": "<div class=\"pill\">A regra nova</div><h2>O gasto público só poderá crescer <span class=\"a\">1,8% ao ano</span> acima da inflação.</h2><div class=\"cards\"><div class=\"card\">{{ic:shield}}<h3>O que fica de fora</h3><p><b>Saúde e Educação</b> não entram nesse limite.</p></div><div class=\"card\">{{ic:alert}}<h3>O gatilho</h3><p>Se a dívida do país subir, entra um corte automático de <b>até 30%</b> em algumas despesas.</p></div></div><div class=\"call\"><b>Detalhe:</b> é uma PEC. Para valer, precisa mudar a Constituição.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Bancos</div><div class=\"node\">Big techs</div><div class=\"node\">Grande agro</div></div><div class=\"stem\"></div><div class=\"node b\">Mais imposto</div></div><div class=\"pill\">Quem paga mais</div><h2>A conta dos tributos vai para <span class=\"a\">três setores.</span></h2><div class=\"lead\"><b>Bancos:</b> o tributo sobre o lucro vai de 20% a 25%.<br><b>Big techs:</b> ganham uma contribuição nova.<br><b>Agro:</b> a renda de grandes produtores entra no imposto mínimo de alta renda.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">corte</div>",
+   "corpo": "<div class=\"pill\">Onde o governo corta</div><h2>Quatro alvos <span class=\"a\">do corte.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">01</div><div class=\"t\"><small>Emendas parlamentares</small>Até <b>30%</b> a menos, cerca de <b>R$ 17 bi</b> em 2027</div></div><div class=\"ev\"><div class=\"dot\">02</div><div class=\"t\"><small>Benefícios</small>Pente-fino contra <b>fraudes e pagamentos indevidos</b></div></div><div class=\"ev\"><div class=\"dot\">03</div><div class=\"t\"><small>Máquina pública</small>Até <b>30%</b> a menos no custeio administrativo</div></div><div class=\"ev\"><div class=\"dot off\">04</div><div class=\"t\"><small>Fundos partidário e eleitoral</small>Até <b>30%</b> a menos</div></div></div><div class=\"call\">Os cortes de 30% dependem do gatilho: <b>só entram se a dívida subir</b>.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">ainda</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Nada disso está <span class=\"a\">valendo ainda.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Depende do Congresso</h3><p>Uma PEC precisa de <b>308 deputados e 49 senadores</b>, em dois turnos em cada Casa.</p></div><div class=\"card\">{{ic:search}}<h3>Há quem ache pouco</h3><p>Analistas ouvidos pela imprensa defendem cortar de <b>R$ 100 bi a R$ 150 bi</b>.</p></div></div><div class=\"call\">O governo quer votar <b>antes do fim desta legislatura</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E no seu bolso?</div><h2>O que muda <span class=\"a\">para você.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>Salário mínimo</h3><p>A regra de reajuste não muda.</p></div><div class=\"card\">{{ic:search}}<h3>Benefícios</h3><p>Passam por revisão contra fraude.</p></div><div class=\"card\">{{ic:shield}}<h3>Saúde e escola</h3><p>Ficam fora do limite de gasto.</p></div></div><div class=\"call\"><b>Dario Durigan (Fazenda):</b> o objetivo é dar condições para o Banco Central reduzir os juros.</div><div class=\"src\">FONTES: O TEMPO · BRASIL 247 · TIMES BRASIL · TVT NEWS · VTV NEWS</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Cortar gasto ou cobrar mais imposto: <span class=\"a\">o que resolve?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
