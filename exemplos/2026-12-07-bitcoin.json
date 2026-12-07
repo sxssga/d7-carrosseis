@@ -1,0 +1,45 @@
+{
+ "slug": "bitcoin",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">bitcoin</div><div class=\"chip\" style=\"top:250px;right:96px\">-23% em 7 dias</div><div class=\"chip w\" style=\"top:470px;left:96px\">mínima ~US$ 41 mil</div>",
+   "corpo": "<h1><span class=\"a\">O Bitcoin não caiu<br>por juros.</span><br>Caiu por medo<br>de uma máquina.</h1><div class=\"lead\">A pior semana desde 2022 começou com um alerta sobre <b>inteligência artificial</b>. Entenda em 7 slides.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O tamanho da queda</div><div class=\"huge\">-23%</div><div class=\"lead\" style=\"margin-top:14px\">em uma semana.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Pior semana desde junho de 2022</h3><p>Naquele mês, o tombo veio da quebra de um grande fundo de cripto.</p></div><div class=\"card\">{{ic:down}}<h3>Mínima perto de US$ 41 mil</h3><p>O fundo do poço foi no sábado, dia 5.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:300px;opacity:.55\">alerta</div>",
+   "corpo": "<div class=\"pill\">O gatilho · 2 de dezembro</div><h2><span class=\"a\">A agência de segurança</span> dos EUA soltou um alerta.</h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>O que a NSA disse</h3><p>A IA avança rápido sobre a <b>criptografia que protege a internet</b>. É preciso trocar de padrão logo.</p></div><div class=\"card\">{{ic:users}}<h3>Quem assinou embaixo</h3><p>As maiores empresas de tecnologia do mundo apoiaram o alerta em conjunto.</p></div></div><div class=\"call\"><b>Resultado:</b> no dia seguinte, o Bitcoin já estava na casa dos US$ 50 mil.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Sua carteira</div><div class=\"node\">Sua chave</div><div class=\"node\">Sua assinatura</div></div><div class=\"stem\"></div><div class=\"node b\">Uma conta de matemática</div></div><div class=\"pill\">Por que bate no Bitcoin</div><h2>O que prova que o Bitcoin é seu <span class=\"a\">é um cálculo.</span></h2><div class=\"lead\">Se uma máquina aprende a quebrar essa conta, ela aprende a <b>assinar no seu lugar</b>. Foi esse medo que o mercado vendeu.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:310px;opacity:.5\">5 dias</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>Cinco dias de <span class=\"a\">pânico.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">02</div><div class=\"t\"><small>2 de dezembro</small>NSA publica o alerta sobre IA e criptografia</div></div><div class=\"ev\"><div class=\"dot\">03</div><div class=\"t\"><small>3 de dezembro</small>Bitcoin cai para a casa dos <b>US$ 50 mil</b></div></div><div class=\"ev\"><div class=\"dot\">05</div><div class=\"t\"><small>5 de dezembro</small>Mínima perto de <b>US$ 41 mil</b>. OpenAI e Anthropic vêm a público</div></div><div class=\"ev\"><div class=\"dot off\">07</div><div class=\"t\"><small>7 de dezembro</small>Bitcoin reage: <b>US$ 47,6 mil</b>, +9,5% em 24h</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">freio</div>",
+   "corpo": "<div class=\"pill\">O freio · 5 de dezembro</div><h2>As empresas dizem: <span class=\"a\">não é ameaça imediata.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>O que acharam</h3><p>Modelos da OpenAI e da Anthropic encontraram <b>falhas matemáticas</b> em parte da criptografia da internet.</p></div><div class=\"card\">{{ic:shield}}<h3>O que prometeram</h3><p>O padrão novo segue seguro. Migração completa até o <b>1º semestre de 2027</b>.</p></div></div><div class=\"call\">Segundo elas, as falhas <b>já existiam</b>. A IA só as encontrou.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">chave</div>",
+   "corpo": "<div class=\"pill\">Não é só cripto</div><h2>A mesma proteção está <span class=\"a\">no seu dia a dia.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:globe}}<h3>Sites</h3><p>É o que garante que o site é ele mesmo.</p></div><div class=\"card\">{{ic:msg}}<h3>Mensagens</h3><p>É o que impede outros de lerem.</p></div><div class=\"card\">{{ic:coin}}<h3>Cripto</h3><p>É o que prova que a moeda é sua.</p></div></div><div class=\"call\"><b>Sam Altman (OpenAI):</b> o governo dos EUA vai supervisionar esse trabalho. Sem crise imediata, mas a transição vai ser difícil.</div><div class=\"src\">FONTES: COINDESK · MERCADO HOJE · TV SIM BRASIL · INVESTALK BB</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você tiraria seu dinheiro de cripto <span class=\"a\">por isso?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
