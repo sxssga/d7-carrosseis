@@ -1,0 +1,45 @@
+{
+ "slug": "tempo-ate-1-trilhao",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">1 tri</div><div class=\"chip\" style=\"top:250px;right:96px\">Apple: 42 anos</div><div class=\"chip w\" style=\"top:470px;left:96px\">Anthropic: menos de 6</div>",
+   "corpo": "<h1><span class=\"a\">A Apple levou 42 anos</span><br>para valer<br>US$ 1 trilhão.<br>A Anthropic,<br>menos de 6.</h1><div class=\"lead\">Quanto tempo cada gigante levou para chegar lá, e quais <b>nunca chegaram</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">A primeira dos EUA</div><div class=\"huge\">42</div><div class=\"lead\" style=\"margin-top:14px\">anos. Da fundação da Apple, em 1976, ao primeiro US$ 1 trilhão, em agosto de 2018.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>1976</h3><p>Fundação, na Califórnia.</p></div><div class=\"card\">{{ic:coin}}<h3>2018</h3><p>Vira a primeira empresa americana de US$ 1 trilhão.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">2021</div>",
+   "corpo": "<div class=\"pill\">A mais rápida</div><h2>A Anthropic foi fundada <span class=\"a\">em 2021.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Maio de 2026</h3><p>Investidores avaliam a empresa em <b>US$ 965 bilhões</b>. Ela ainda estava fora da bolsa.</p></div><div class=\"card\">{{ic:globe}}<h3>Novembro de 2026</h3><p>Estreia na bolsa já valendo <b>mais de US$ 1 trilhão</b>.</p></div></div><div class=\"call\">São medidas diferentes: a primeira é avaliação em rodada privada; a segunda, valor de mercado em bolsa.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">anos</div>",
+   "corpo": "<div class=\"pill\">Anos até US$ 1 trilhão</div><h2>As que <span class=\"a\">mais demoraram.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">44</div><div class=\"t\"><small>Microsoft</small>Fundada em 1975, chegou lá em <b>2019</b></div></div><div class=\"ev\"><div class=\"dot\">42</div><div class=\"t\"><small>Apple</small>Fundada em 1976, chegou lá em <b>2018</b></div></div><div class=\"ev\"><div class=\"dot\">30</div><div class=\"t\"><small>Nvidia</small>Fundada em 1993, chegou lá em <b>2023</b></div></div><div class=\"ev\"><div class=\"dot off\">24</div><div class=\"t\"><small>Amazon</small>Fundada em 1994, chegou lá em <b>2018</b></div></div></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">menos</div>",
+   "corpo": "<div class=\"pill\">Anos até US$ 1 trilhão</div><h2>As que <span class=\"a\">foram mais rápido.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">21</div><div class=\"t\"><small>Alphabet (Google)</small>Fundada em 1998, chegou lá em <b>2020</b></div></div><div class=\"ev\"><div class=\"dot\">18</div><div class=\"t\"><small>Tesla</small>Fundada em 2003, chegou lá em <b>2021</b></div></div><div class=\"ev\"><div class=\"dot\">17</div><div class=\"t\"><small>Meta (Facebook)</small>Fundada em 2004, chegou lá em <b>2021</b></div></div><div class=\"ev\"><div class=\"dot\">&lt;6</div><div class=\"t\"><small>Anthropic</small>Fundada em 2021, chegou lá em <b>2026</b></div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">nunca</div>",
+   "corpo": "<div class=\"pill\">As centenárias</div><h2>E tem gigante que <span class=\"a\">nunca chegou lá.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:cal}}<h3>Coca-Cola</h3><p>No mercado desde 1886.</p></div><div class=\"card\">{{ic:cal}}<h3>Johnson &amp; Johnson</h3><p>No mercado desde 1886.</p></div><div class=\"card\">{{ic:cal}}<h3>McDonald's</h3><p>No mercado desde 1940.</p></div></div><div class=\"call\">Nenhuma das três valeu US$ 1 trilhão até hoje. <b>Marca famosa não é o mesmo que valer mais na bolsa.</b></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Chegar rápido <span class=\"a\">não garante ficar.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Dá para cair</h3><p>Tesla e Meta passaram de US$ 1 trilhão em 2021. <b>Em 2022, as duas já valiam menos que isso</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>Dólar de épocas diferentes</h3><p>Os valores não estão corrigidos pela inflação. US$ 1 trilhão em 2018 comprava mais que hoje.</p></div></div><div class=\"call\">Valor de mercado é o que investidores pagam hoje pelo que esperam do futuro.</div><div class=\"src\">FONTES: CNBC · CNN · AXIOS · COMPANIESMARKETCAP</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Qual será a próxima empresa a valer <span class=\"a\">US$ 1 trilhão?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

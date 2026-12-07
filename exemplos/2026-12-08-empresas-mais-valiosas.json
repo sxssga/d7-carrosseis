@@ -1,0 +1,45 @@
+{
+ "slug": "empresas-mais-valiosas",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">top 10</div><div class=\"chip\" style=\"top:250px;right:96px\">US$ 5 trilhões</div><div class=\"chip w\" style=\"top:470px;left:96px\">dezembro de 2026</div>",
+   "corpo": "<h1>As empresas mais<br>valiosas do mundo.<br><span class=\"a\">Uma delas vale<br>US$ 5 trilhões.</span></h1><div class=\"lead\">O ranking por valor de mercado no <b>começo de dezembro de 2026</b>, e duas estreantes que entraram direto no topo.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">1º lugar · Apple</div><div class=\"huge\">5 tri</div><div class=\"lead\" style=\"margin-top:14px\">de dólares. É quanto vale a Apple na bolsa.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Fundada em 1976</h3><p>Chegou ao primeiro US$ 1 trilhão em 2018. Hoje vale cinco vezes isso.</p></div><div class=\"card\">{{ic:down}}<h3>Folga na liderança</h3><p>Está mais de <b>US$ 1 trilhão</b> à frente da segunda colocada.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">2º 3º 4º</div>",
+   "corpo": "<div class=\"pill\">2º ao 4º lugar</div><h2>Três empresas disputam <span class=\"a\">o segundo lugar.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>Nvidia</h3><p>Os chips que rodam a inteligência artificial.</p></div><div class=\"card\">{{ic:search}}<h3>Alphabet</h3><p>A dona do Google e do YouTube.</p></div><div class=\"card\">{{ic:globe}}<h3>Microsoft</h3><p>Windows, Office e nuvem.</p></div></div><div class=\"call\">As três valem entre <b>US$ 3,3 e US$ 3,6 trilhões</b>. A ordem entre elas muda de um dia para o outro.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">5 a 10</div>",
+   "corpo": "<div class=\"pill\">Do 5º ao 10º</div><h2>O resto do <span class=\"a\">top 10.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">05</div><div class=\"t\"><small>Amazon · EUA</small>Perto de <b>US$ 2,8 trilhões</b></div></div><div class=\"ev\"><div class=\"dot\">06</div><div class=\"t\"><small>TSMC · Taiwan</small>Perto de <b>US$ 1,8 trilhão</b>. Fabrica os chips das outras</div></div><div class=\"ev\"><div class=\"dot\">7·8</div><div class=\"t\"><small>Saudi Aramco e SpaceX</small>Perto de <b>US$ 1,7 trilhão</b> cada. Trocam de posição</div></div><div class=\"ev\"><div class=\"dot off\">9·10</div><div class=\"t\"><small>Anthropic, Tesla e Meta</small>Perto de <b>US$ 1,6 trilhão</b>. Três empresas para duas vagas</div></div></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">2026</div>",
+   "corpo": "<div class=\"pill\">As estreantes</div><h2>Duas delas nem estavam na bolsa <span class=\"a\">no começo do ano.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>SpaceX</h3><p>Abriu capital em <b>junho de 2026</b>, com o maior IPO da história até então.</p></div><div class=\"card\">{{ic:msg}}<h3>Anthropic</h3><p>Abriu capital em <b>novembro de 2026</b> e bateu o recorde: <b>US$ 81,3 bilhões</b> captados.</p></div></div><div class=\"call\">IPO é quando a empresa vende ações na bolsa pela primeira vez.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">padrão</div>",
+   "corpo": "<div class=\"pill\">O que elas têm em comum</div><h2>Dois padrões <span class=\"a\">saltam aos olhos.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Quase todas são dos EUA</h3><p><b>8 das 10</b> maiores são americanas. As outras duas são de Taiwan e da Arábia Saudita.</p></div><div class=\"card\">{{ic:coin}}<h3>Quase todas são de tecnologia</h3><p>Chips, nuvem e inteligência artificial dominam a lista.</p></div></div><div class=\"call\">A única de petróleo no top 10 é a <b>Saudi Aramco</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">valor</div>",
+   "corpo": "<div class=\"pill\">Para ler o ranking direito</div><h2>O que é <span class=\"a\">valor de mercado.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>A conta</h3><p>É o preço de uma ação multiplicado pelo número de ações. <b>Não é o dinheiro em caixa</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>Muda todo dia</h3><p>Se a ação sobe ou cai, a posição no ranking muda junto.</p></div></div><div class=\"call\">Os valores são do <b>começo de dezembro de 2026</b> e estão arredondados.</div><div class=\"src\">FONTES: COMPANIESMARKETCAP · MOTLEY FOOL · INVESTING.COM · CNBC</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Qual delas você acha que <span class=\"a\">sai da lista em 10 anos?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
