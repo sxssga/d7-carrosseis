@@ -1,0 +1,45 @@
+{
+ "slug": "fed-sobe-juros",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">juros</div><div class=\"chip\" style=\"top:250px;right:96px\">4% a 4,25% ao ano</div><div class=\"chip w\" style=\"top:470px;left:96px\">+0,25 ponto</div>",
+   "corpo": "<h1><span class=\"a\">Os EUA subiram<br>os juros.</span><br>E contrariaram<br>Trump.</h1><div class=\"lead\">O Fed, o banco central americano, decidiu hoje. <b>O que muda no dólar, na bolsa e no seu bolso</b>, em 7 slides.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">4,25%</div><div class=\"lead\" style=\"margin-top:14px\">é o teto da nova faixa de juros dos EUA: de 4% a 4,25% ao ano.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Alta de 0,25 ponto</h3><p>Era o esperado: a aposta do mercado passava de <b>90%</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>Segunda alta de 2026</h3><p>A primeira foi em <b>setembro</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">preço</div>",
+   "corpo": "<div class=\"pill\">O motivo</div><h2>A inflação americana<br><span class=\"a\">não cede.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Longe da meta</h3><p>Está <b>mais de 1 ponto</b> acima da meta de 2% ao ano.</p></div><div class=\"card\">{{ic:globe}}<h3>Petróleo e tarifas</h3><p>Barril caro e tarifas de importação pressionam os preços por lá.</p></div></div><div class=\"call\"><b>Juro mais alto</b> é o remédio do Fed para esfriar os preços.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Juro maior nos EUA</div><div class=\"node\">Dinheiro vai para lá</div></div><div class=\"stem\"></div><div class=\"node b\">Dólar pressionado aqui</div></div><div class=\"pill\">Por que importa</div><h2>Juro alto lá<br><span class=\"a\">puxa dinheiro daqui.</span></h2><div class=\"lead\">O investidor ganha mais deixando o dinheiro nos EUA, com menos risco. <b>Sobra menos para países como o Brasil</b>, e o dólar tende a subir.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">fed</div>",
+   "corpo": "<div class=\"pill\">A queda de braço</div><h2>Trump pediu corte.<br><span class=\"a\">O Fed subiu.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">01</div><div class=\"t\"><small>Antes da reunião</small>Trump pede em público um <b>corte grande</b> nos juros</div></div><div class=\"ev\"><div class=\"dot\">02</div><div class=\"t\"><small>Terça, 8</small>Imprensa dos EUA relata <b>mensagens ao Fed</b> pedindo corte</div></div><div class=\"ev\"><div class=\"dot\">03</div><div class=\"t\"><small>Quarta, 9</small>O Fed sobe o juro para <b>4% a 4,25%</b></div></div></div><div class=\"call\">Kevin Warsh, que preside o Fed, <b>foi indicado pelo próprio Trump</b>.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">selic</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>O Brasil ainda paga<br><span class=\"a\">muito mais.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>Selic em 13,75%</h3><p>Era a taxa antes da reunião do Copom desta quarta.</p></div><div class=\"card\">{{ic:shield}}<h3>Distância grande</h3><p>O juro daqui fica perto de <b>9,5 pontos</b> acima do americano.</p></div></div><div class=\"call\">A diferença <b>encolhe</b>, mas continua grande.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E no seu bolso?</div><h2>Onde isso <span class=\"a\">chega em você.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:globe}}<h3>Dólar</h3><p>Tende a ficar mais caro: viagem e importados.</p></div><div class=\"card\">{{ic:coin}}<h3>Preços</h3><p>Dólar alto pesa em combustível e comida.</p></div><div class=\"card\">{{ic:down}}<h3>Bolsa</h3><p>Virou para queda depois da decisão.</p></div></div><div class=\"call\">Na terça, o dólar fechou em <b>R$ 5,72</b>.</div><div class=\"src\">FONTES: INFOMONEY · EXAME · SEU DINHEIRO · MONEY TIMES</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Dólar mais caro: <span class=\"a\">onde pesa mais para você?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
