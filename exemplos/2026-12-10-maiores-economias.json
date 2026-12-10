@@ -1,0 +1,45 @@
+{
+ "slug": "maiores-economias",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">top 10</div><div class=\"chip\" style=\"top:250px;right:96px\">US$ 2,65 trilhões</div><div class=\"chip w\" style=\"top:470px;left:96px\">FMI · 2026</div>",
+   "corpo": "<h1>As maiores economias<br>do mundo.<br><span class=\"a\">O Brasil é a 10ª.</span></h1><div class=\"lead\">O ranking do FMI para <b>2026</b>, quem está na frente e por que o Brasil pode subir duas posições em 2027.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">10º lugar · Brasil</div><div class=\"huge\">2,65 tri</div><div class=\"lead\" style=\"margin-top:14px\">de dólares. É o PIB do Brasil em 2026, na estimativa do FMI.</div><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>O que é PIB</h3><p>É a soma de tudo o que o país produz em um ano.</p></div><div class=\"card\">{{ic:globe}}<h3>De volta ao top 10</h3><p>Em 2025, o Brasil estava em <b>11º lugar</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">1º 2º</div>",
+   "corpo": "<div class=\"pill\">1º e 2º lugar</div><h2>Duas economias estão<br><span class=\"a\">em outro patamar.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>Estados Unidos</h3><p>Perto de <b>US$ 32,6 trilhões</b>. Mais de 12 vezes o Brasil.</p></div><div class=\"card\">{{ic:users}}<h3>China</h3><p>Perto de <b>US$ 21,5 trilhões</b>. Cerca de 8 vezes o Brasil.</p></div></div><div class=\"call\">Juntas, as duas valem mais que <b>as outras oito do top 10 somadas</b>.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">3 a 9</div>",
+   "corpo": "<div class=\"pill\">Do 3º ao 9º</div><h2>Quem está na frente<br><span class=\"a\">do Brasil.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">03</div><div class=\"t\"><small>Alemanha</small>Perto de <b>US$ 5,5 trilhões</b></div></div><div class=\"ev\"><div class=\"dot\">4·5</div><div class=\"t\"><small>Japão e Reino Unido</small>Perto de <b>US$ 4,3 trilhões</b> cada</div></div><div class=\"ev\"><div class=\"dot\">6·7</div><div class=\"t\"><small>Índia e França</small>Perto de <b>US$ 4,1</b> e <b>US$ 3,6 trilhões</b></div></div><div class=\"ev\"><div class=\"dot off\">8·9</div><div class=\"t\"><small>Rússia e Itália</small>Perto de <b>US$ 2,9</b> e <b>US$ 2,7 trilhões</b></div></div></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">2027</div>",
+   "corpo": "<div class=\"pill\">A projeção</div><h2>Em 2027, o FMI vê o Brasil<br><span class=\"a\">em 8º lugar.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>Passa Itália e Rússia</h3><p>PIB projetado perto de <b>US$ 2,8 trilhões</b>.</p></div><div class=\"card\">{{ic:cal}}<h3>Última vez: 2017</h3><p>A melhor marca do Brasil foi o <b>7º lugar</b>, de 2010 a 2014.</p></div></div><div class=\"call\">É projeção, não resultado. O FMI revisa os números a cada relatório.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">renda</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>PIB grande não é <span class=\"a\">renda alta por pessoa.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:users}}<h3>Brasil</h3><p>Perto de <b>US$ 12,4 mil</b> por pessoa ao ano.</p></div><div class=\"card\">{{ic:users}}<h3>Itália</h3><p>Perto de <b>US$ 45,9 mil</b> por pessoa ao ano.</p></div><div class=\"card\">{{ic:users}}<h3>EUA</h3><p>Perto de <b>US$ 95,2 mil</b> por pessoa ao ano.</p></div></div><div class=\"call\">Dividido pela população, o Brasil produz <b>pouco mais de um quarto</b> do que a Itália produz por pessoa.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">dólar</div>",
+   "corpo": "<div class=\"pill\">Para ler o ranking direito</div><h2>O ranking é medido <span class=\"a\">em dólar.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>O câmbio pesa</h3><p>Se o real perde valor, o Brasil cai no ranking <b>sem produzir menos</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>Disputa apertada</h3><p>Em 2027, a folga sobre a Itália é de perto de <b>US$ 24 bilhões</b>.</p></div></div><div class=\"call\">O ranking mede o tamanho da economia, não a vida de quem mora no país.</div><div class=\"src\">FONTES: FMI (WEO, OUT/2026) · AGÊNCIA BRASIL · O POVO · WORLDOMETER</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você acha que o Brasil<br><span class=\"a\">chega ao 8º lugar<br>em 2027?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
