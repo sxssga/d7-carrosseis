@@ -1,0 +1,45 @@
+{
+ "slug": "licoes-de-buffett",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:300px\">buffett</div><div class=\"chip\" style=\"top:250px;right:96px\">1930 – 2026</div><div class=\"chip w\" style=\"top:470px;left:96px\">US$ 160 bilhões</div>",
+   "corpo": "<h1>Warren Buffett:<br><span class=\"a\">5 lições de quem investiu<br>por 80 anos.</span></h1><div class=\"lead\">Ele morreu em <b>1º de dezembro</b>, aos 96 anos. O que o investidor mais famoso do mundo fazia de diferente.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O resultado</div><div class=\"huge\">20%</div><div class=\"lead\" style=\"margin-top:14px\">ao ano, em média, por seis décadas. Foi o retorno da empresa dele, a Berkshire Hathaway. Quase o dobro da bolsa americana.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Começou aos 11 anos</h3><p>Foi a idade em que comprou as primeiras ações.</p></div><div class=\"card\">{{ic:coin}}<h3>De tecido a US$ 1 trilhão</h3><p>A Berkshire era uma fábrica têxtil. Hoje vale mais de <b>US$ 1 trilhão</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">1 e 2</div>",
+   "corpo": "<div class=\"pill\">Lições 1 e 2</div><h2>Compre empresas,<br><span class=\"a\">não códigos.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>1. Ação é um pedaço de empresa</h3><p>Ele olhava o negócio por trás da ação, <b>não o gráfico de preço</b>.</p></div><div class=\"card\">{{ic:shield}}<h3>2. Qualidade antes de pechincha</h3><p>Com o sócio Charlie Munger, passou a preferir <b>empresa boa</b> a empresa só barata.</p></div></div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">tempo</div>",
+   "corpo": "<div class=\"pill\">Lição 3</div><h2>Deixe o tempo<br><span class=\"a\">fazer o trabalho.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>1994</h3><p>A Berkshire recebia perto de <b>US$ 75 milhões</b> por ano em dividendos da Coca-Cola.</p></div><div class=\"card\">{{ic:coin}}<h3>2022</h3><p>Com as mesmas ações, recebia perto de <b>US$ 700 milhões</b> por ano.</p></div></div><div class=\"call\">Ele não vendeu. Comprar e manter foi a marca dele.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">vida</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>96 anos<br><span class=\"a\">em quatro datas.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">1930</div><div class=\"t\"><small>Omaha, EUA</small>Nasce em <b>30 de agosto</b></div></div><div class=\"ev\"><div class=\"dot\">1965</div><div class=\"t\"><small>Berkshire Hathaway</small>Assume o <b>controle</b> da empresa</div></div><div class=\"ev\"><div class=\"dot\">2010</div><div class=\"t\"><small>Giving Pledge</small>Lança com Bill Gates a campanha para bilionários <b>doarem a fortuna</b></div></div><div class=\"ev\"><div class=\"dot off\">2026</div><div class=\"t\"><small>1º de dezembro</small>Morre aos <b>96 anos</b></div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">4 e 5</div>",
+   "corpo": "<div class=\"pill\">Lições 4 e 5</div><h2>Viva com menos<br><span class=\"a\">do que você ganha.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:shield}}<h3>4. Vida simples</h3><p>Morou na mesma casa em Omaha, comprada em <b>1958</b>, até o fim.</p></div><div class=\"card\">{{ic:users}}<h3>5. Devolva</h3><p>Prometeu doar <b>mais de 99%</b> da fortuna.</p></div></div><div class=\"call\">A fortuna dele era estimada em <b>US$ 160 bilhões</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>O que deu certo para ele<br><span class=\"a\">não é receita.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Ele também errou</h3><p>Vendeu as primeiras ações com lucro pequeno. <b>Depois elas subiram mais.</b></p></div><div class=\"card\">{{ic:search}}<h3>Outro tempo</h3><p>Retorno passado não garante retorno futuro. Isto não é recomendação de investimento.</p></div></div><div class=\"call\">A sucessão já estava feita: Greg Abel comanda a Berkshire desde o começo de 2026.</div><div class=\"src\">FONTES: EXAME · JORNAL ECONÓMICO</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Qual dessas lições<br><span class=\"a\">você já pratica?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

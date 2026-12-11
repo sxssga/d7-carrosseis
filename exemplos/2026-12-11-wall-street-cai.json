@@ -1,0 +1,45 @@
+{
+ "slug": "wall-street-cai",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">−3%</div><div class=\"chip\" style=\"top:250px;right:96px\">Dow: −1.600 pontos</div><div class=\"chip w\" style=\"top:470px;left:96px\">10 de dezembro</div>",
+   "corpo": "<h1>As bolsas dos EUA<br>caíram 3%<br><span class=\"a\">em um único dia.</span></h1><div class=\"lead\">Juro mais alto e dúvida sobre os gastos com IA derrubaram Wall Street na quinta. <b>O reflexo chegou ao Brasil no mesmo dia.</b></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">−3%</div><div class=\"lead\" style=\"margin-top:14px\">Foi a queda das três principais bolsas dos EUA na quinta, 10 de dezembro.</div><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Dow Jones</h3><p>Perdeu perto de <b>1.600 pontos</b> e fechou abaixo dos 50 mil.</p></div><div class=\"card\">{{ic:alert}}<h3>Quase tudo caiu</h3><p><b>94%</b> das ações do índice S&amp;P 500 fecharam em queda.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">medo</div>",
+   "corpo": "<div class=\"pill\">O gatilho</div><h2>Dois medos<br><span class=\"a\">ao mesmo tempo.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>Juro mais alto</h3><p>O banco central dos EUA subiu a taxa na quarta e indicou novas altas em 2027. A inflação está em <b>3,7%</b>, longe da meta de 2%.</p></div><div class=\"card\">{{ic:search}}<h3>Dúvida sobre a IA</h3><p>A obra de um grande data center foi <b>suspensa por falta de financiamento</b>. As ações de IA caíram juntas.</p></div></div><div class=\"call\">A Nvidia caiu perto de <b>5%</b> no dia.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">Brasil</div>",
+   "corpo": "<div class=\"pill\">Por que importa aqui</div><h2>No Brasil, o reflexo veio<br><span class=\"a\">no mesmo dia.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Ibovespa</h3><p>A bolsa brasileira caiu <b>1,51%</b> na quinta.</p></div><div class=\"card\">{{ic:coin}}<h3>Dólar</h3><p>Subiu <b>1,69%</b> e fechou perto de <b>R$ 5,78</b>.</p></div></div><div class=\"call\">Quando o investidor fica com medo, tira dinheiro de países emergentes e corre para o dólar.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">3 dias</div>",
+   "corpo": "<div class=\"pill\">A sequência</div><h2>Três dias que<br><span class=\"a\">viraram a semana.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">QUA</div><div class=\"t\"><small>9 de dezembro</small>O banco central dos EUA <b>sobe os juros</b> para 4% a 4,25%</div></div><div class=\"ev\"><div class=\"dot\">QUI</div><div class=\"t\"><small>10 de dezembro, manhã</small>Sai a inflação americana: <b>3,7%</b> em 12 meses</div></div><div class=\"ev\"><div class=\"dot\">QUI</div><div class=\"t\"><small>10 de dezembro, tarde</small>As três bolsas dos EUA fecham em queda de <b>perto de 3%</b></div></div><div class=\"ev\"><div class=\"dot off\">SEX</div><div class=\"t\"><small>11 de dezembro</small>Bolsas da Ásia e da Europa <b>abrem em queda</b></div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Um dia ruim<br><span class=\"a\">não é uma crise.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Pior dia em 5 semanas</h3><p>Para o Dow Jones, foi a maior queda desde o começo de novembro. <b>Não é recorde.</b></p></div><div class=\"card\">{{ic:search}}<h3>Perto de 10% do topo</h3><p>O S&amp;P 500 está perto de <b>10% abaixo do recorde</b>. O mercado chama isso de correção.</p></div></div><div class=\"call\">Nem tudo caiu: a Broadcom subiu depois de divulgar lucro acima do esperado.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>Onde isso chega<br><span class=\"a\">no seu bolso.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>Dólar</h3><p>Viagem, eletrônico e importado ficam mais caros.</p></div><div class=\"card\">{{ic:users}}<h3>Fundos</h3><p>Previdência e fundos com ações sentem na cota.</p></div><div class=\"card\">{{ic:alert}}<h3>Juros</h3><p>Juro alto lá dificulta juro menor aqui.</p></div></div><div class=\"call\">Bolsa sobe e cai. O que muda o resultado é o que você faz nos dias de queda.</div><div class=\"src\">FONTES: INFOMONEY · SPACEMONEY · EL TIEMPO LATINO · LONGBRIDGE</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Queda assim te dá medo<br><span class=\"a\">ou você nem olha?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
