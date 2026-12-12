@@ -1,0 +1,45 @@
+{
+ "slug": "ia-supera-humanos-2028",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">2028</div><div class=\"chip\" style=\"top:250px;right:96px\">mais de 50% de chance</div><div class=\"chip w\" style=\"top:470px;left:96px\">estudo · dez/2026</div>",
+   "corpo": "<h1>A IA pode superar<br>os melhores humanos<br><span class=\"a\">até o fim de 2028.</span></h1><div class=\"lead\">É o que projeta um estudo de economistas da Anthropic, a empresa do Claude. <b>Os próprios autores dizem que os números são incertos.</b></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">50%+</div><div class=\"lead\" style=\"margin-top:14px\">É a chance, segundo o estudo, de a IA superar os melhores humanos na maioria das tarefas de raciocínio até o fim de 2028.</div><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Quem assina</h3><p><b>Cinco economistas</b> da Anthropic e um pesquisador da Universidade de Stanford.</p></div><div class=\"card\">{{ic:alert}}<h3>A condição</h3><p>Vale se nada for feito para <b>frear o ritmo</b> de avanço da IA.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">IA + IA</div>",
+   "corpo": "<div class=\"pill\">O gatilho</div><h2>A IA começou<br><span class=\"a\">a construir IA.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>O mecanismo</h3><p>Modelos de IA ajudam a projetar os <b>próprios sucessores</b>. Antes, isso era trabalho só de programador.</p></div><div class=\"card\">{{ic:shield}}<h3>Já em teste</h3><p>A Anthropic diz testar um modelo <b>mais capaz</b> que o melhor que ela vende hoje.</p></div></div><div class=\"call\">O nome técnico é autoaperfeiçoamento recursivo.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">onde</div>",
+   "corpo": "<div class=\"pill\">Por que importa</div><h2>Onde a IA pode<br><span class=\"a\">passar na frente.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:search}}<h3>Ciência</h3><p>Medicina, física, química e biologia.</p></div><div class=\"card\">{{ic:coin}}<h3>Escritório</h3><p>Programação, matemática, economia e finanças.</p></div><div class=\"card\">{{ic:users}}<h3>Pessoas</h3><p>Ensino e apoio à saúde mental.</p></div></div><div class=\"call\">São áreas citadas no estudo. <b>Não é uma lista de profissões que vão acabar.</b></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">prazo</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>Três datas<br><span class=\"a\">para guardar.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">NOV</div><div class=\"t\"><small>Fim de novembro de 2026</small>A Anthropic diz que <b>reduziu o ritmo</b> de um novo modelo para ter mais tempo de testes de segurança</div></div><div class=\"ev\"><div class=\"dot\">DEZ</div><div class=\"t\"><small>10 de dezembro de 2026</small>O estudo é <b>divulgado</b></div></div><div class=\"ev\"><div class=\"dot off\">2028</div><div class=\"t\"><small>Fim de 2028</small>Prazo da projeção: IA à frente dos melhores humanos na <b>maioria das tarefas de raciocínio</b></div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>É projeção,<br><span class=\"a\">não é fato.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Os autores avisam</h3><p>Eles dizem que todos os números são incertos e que o modelo <b>pode estar errado</b>.</p></div><div class=\"card\">{{ic:search}}<h3>Quem assina vende IA</h3><p>Cinco dos seis autores trabalham na Anthropic, <b>que desenvolve o Claude</b>.</p></div></div><div class=\"call\">O estudo mede capacidade da IA. Não mede emprego, salário nem data de chegada na sua empresa.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">você</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>O que dá para fazer<br><span class=\"a\">com essa informação.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:shield}}<h3>Aprenda a usar</h3><p>Quem sabe usar IA no trabalho tende a sair na frente de quem ignora.</p></div><div class=\"card\">{{ic:cal}}<h3>Desconfie de data exata</h3><p>Previsão de IA já errou para mais e para menos.</p></div></div><div class=\"call\">Ninguém sabe a data. Vale se preparar mesmo assim.</div><div class=\"src\">FONTES: EURONEWS (AFP) · JORNAL ECONÓMICO · THE DECODER</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você acha que a IA passa<br><span class=\"a\">os humanos até 2028?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
