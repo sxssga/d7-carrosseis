@@ -1,0 +1,45 @@
+{
+ "slug": "ia-empregos-2032",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">vagas</div><div class=\"chip\" style=\"top:250px;right:96px\">19 mi criados</div><div class=\"chip w\" style=\"top:470px;left:96px\">18 mi eliminados</div>",
+   "corpo": "<h1><span class=\"a\">A IA vai criar<br>19 milhões de vagas.</span><br>E eliminar<br>18 milhões.</h1><div class=\"lead\">Projeção do Fórum Econômico Mundial até 2032. <b>Quem perde, quem ganha e o Brasil</b>, em 7 slides.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">19 mi</div><div class=\"lead\" style=\"margin-top:14px\">de empregos criados pela IA até 2032. E 18 milhões eliminados.</div><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Quase um empate</h3><p>O saldo é positivo, mas <b>pequeno</b> perto do tamanho da troca.</p></div><div class=\"card\">{{ic:users}}<h3>Quem fez a conta</h3><p>Mais de <b>1.500 empresas</b> ouvidas em <b>55 economias</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">2032</div>",
+   "corpo": "<div class=\"pill\">O relatório</div><h2>Nada muda mais o emprego<br><span class=\"a\">do que a IA.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Saiu em dezembro</h3><p>É o relatório <b>Futuro dos Empregos</b>, com projeção de 2027 a 2032.</p></div><div class=\"card\">{{ic:globe}}<h3>Em 79% das funções</h3><p>É onde as empresas esperam <b>usar IA</b> até lá.</p></div></div><div class=\"call\"><b>Somando tudo, não só a IA:</b> 217 milhões de vagas criadas e 128 milhões eliminadas.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Uma vaga some</div><div class=\"node\">Outra vaga surge</div></div><div class=\"stem\"></div><div class=\"node b\">Nem sempre para a mesma pessoa</div></div><div class=\"pill\">Por que importa</div><h2>A vaga que some<br><span class=\"a\">não é a que surge.</span></h2><div class=\"lead\"><b>Somem no mundo:</b> cerca de 11 milhões de vagas de operador de caixa e 5 milhões de assistente administrativo.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">brasil</div>",
+   "corpo": "<div class=\"pill\">Brasil x mundo</div><h2>Aqui, o efeito é <span class=\"a\">mais forte.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">+48</div><div class=\"t\"><small>Especialistas em IA</small>Alta de <b>48%</b> no Brasil. No mundo, 38%</div></div><div class=\"ev\"><div class=\"dot off\">-27</div><div class=\"t\"><small>Assistentes administrativos</small>Queda de <b>27%</b> no Brasil. No mundo, 22%</div></div><div class=\"ev\"><div class=\"dot\">70</div><div class=\"t\"><small>Precisam de treinamento</small><b>70 em cada 100</b> no Brasil. No mundo, 64</div></div><div class=\"ev\"><div class=\"dot\">55</div><div class=\"t\"><small>Empresas que esperam contratar mais</small><b>55%</b> no Brasil. No mundo, 49%</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">obra</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>As vagas que mais crescem <span class=\"a\">não são de tecnologia.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Campo, obra e hospital</h3><p>Agricultura: <b>+12 mi</b>. Construção: <b>+10 mi</b>. Enfermagem: <b>+8 mi</b>.</p></div><div class=\"card\">{{ic:down}}<h3>Queda até na tecnologia</h3><p>Desenvolvedor web: <b>-22%</b>. Testador de software: <b>-16%</b>.</p></div></div><div class=\"call\">Números do mundo, com <b>todas as tendências</b> somadas.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">você</div>",
+   "corpo": "<div class=\"pill\">E no seu trabalho?</div><h2>O que muda <span class=\"a\">para você.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:search}}<h3>Vai ter que aprender</h3><p>64 em cada 100 precisam de treinamento.</p></div><div class=\"card\">{{ic:alert}}<h3>Nem todos recebem</h3><p>14 em cada 100 devem ficar sem.</p></div><div class=\"card\">{{ic:shield}}<h3>O mais pedido</h3><p>Saber usar IA: 53% das empresas.</p></div></div><div class=\"call\"><b>Lembrete:</b> é projeção das empresas ouvidas, não certeza.</div><div class=\"src\">FONTES: DIÁRIO DO COMÉRCIO · DIÁRIO DO GRANDE ABC · GUIA DE TI · BRASIL EM FOLHAS</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>A IA vai tirar<br>ou melhorar<br><span class=\"a\">o seu emprego?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
