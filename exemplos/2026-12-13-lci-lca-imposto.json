@@ -1,0 +1,45 @@
+{
+ "slug": "lci-lca-imposto",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">isento</div><div class=\"chip\" style=\"top:250px;right:96px\">5% de IR</div><div class=\"chip w\" style=\"top:470px;left:96px\">a partir de 2027</div>",
+   "corpo": "<h1><span class=\"a\">LCI e LCA vão<br>pagar imposto.</span><br>Veja o que muda<br>para você.</h1><div class=\"lead\">A Câmara aprovou na sexta. <b>Quem paga, quem escapa e quanto fica com o imposto</b>, em 7 slides.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">5%</div><div class=\"lead\" style=\"margin-top:14px\">de Imposto de Renda sobre o rendimento de LCI e LCA novas.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Vale a partir de 2027</h3><p>Só para títulos emitidos de <b>1º de janeiro</b> em diante.</p></div><div class=\"card\">{{ic:coin}}<h3>Retido na fonte</h3><p>O imposto já sai descontado, com <b>alíquota única</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">voto</div>",
+   "corpo": "<div class=\"pill\">O que aconteceu</div><h2>A Câmara aprovou.<br><span class=\"a\">Falta a sanção.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Votação na sexta, 11</h3><p>O projeto faz parte do <b>pacote fiscal</b> do governo.</p></div><div class=\"card\">{{ic:alert}}<h3>Falta um passo</h3><p>O texto foi para a <b>sanção do presidente</b>. Só depois vira lei.</p></div></div><div class=\"call\"><b>Também entram:</b> CRI, CRA e LIG, outros títulos que hoje são isentos.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Bancos</div><div class=\"node\">Big techs</div><div class=\"node\">Investidor</div></div><div class=\"stem\"></div><div class=\"node b\">Mais imposto</div></div><div class=\"pill\">Por que importa</div><h2>O mesmo projeto cobra de <span class=\"a\">três lados.</span></h2><div class=\"lead\"><b>Bancos:</b> o tributo sobre o lucro vai de 20% a 25%.<br><b>Big techs:</b> contribuição nova de 5% sobre a receita.<br><b>Investidor:</b> 5% nos títulos que eram isentos.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">renda</div>",
+   "corpo": "<div class=\"pill\">A comparação</div><h2>Ainda paga menos<br><span class=\"a\">que o CDB.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot off\">0%</div><div class=\"t\"><small>LCI e LCA de hoje</small>Isentas de Imposto de Renda</div></div><div class=\"ev\"><div class=\"dot\">5%</div><div class=\"t\"><small>LCI e LCA emitidas a partir de 2027</small>Em <b>qualquer prazo</b></div></div><div class=\"ev\"><div class=\"dot\">15%</div><div class=\"t\"><small>CDB e Tesouro Direto</small>Para quem fica <b>mais de 2 anos</b></div></div><div class=\"ev\"><div class=\"dot\">22%</div><div class=\"t\"><small>CDB e Tesouro Direto</small><b>22,5%</b> para quem sai em até 6 meses</div></div></div><div class=\"call\">A cada <b>R$ 100 de rendimento</b>, R$ 5 ficam com o imposto.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>O que você já tem <span class=\"a\">não muda.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:shield}}<h3>Título antigo segue isento</h3><p>Emitido até <b>31/12/2026</b>, fica sem imposto até o vencimento.</p></div><div class=\"card\">{{ic:search}}<h3>O que ficou de fora</h3><p><b>Debêntures incentivadas</b> continuam isentas.</p></div></div><div class=\"call\"><b>Fundos imobiliários:</b> o cotista segue isento, mas o fundo paga 5% sobre os títulos novos que comprar.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E no seu bolso?</div><h2>O que muda <span class=\"a\">para você.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:shield}}<h3>Quem já tem</h3><p>Nada muda até o vencimento.</p></div><div class=\"card\">{{ic:coin}}<h3>Quem aplicar em 2027</h3><p>Recebe o rendimento com 5% a menos.</p></div><div class=\"card\">{{ic:search}}<h3>Ao comparar</h3><p>Olhe o ganho já sem o imposto.</p></div></div><div class=\"call\"><b>Lembrete:</b> sem a sanção do presidente, nada disso vale ainda.</div><div class=\"src\">FONTES: INFOMONEY · EXAME · AGÊNCIA BRASIL · BRASIL DE FATO · BRA 1</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Com 5% de imposto,<br>você continua<br><span class=\"a\">na LCI e LCA?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
