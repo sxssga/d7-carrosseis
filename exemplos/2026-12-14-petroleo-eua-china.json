@@ -1,0 +1,45 @@
+{
+ "slug": "petroleo-eua-china",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">G20</div><div class=\"chip\" style=\"top:250px;right:96px\">14 de dezembro</div><div class=\"chip w\" style=\"top:470px;left:96px\">ainda sem acordo</div>",
+   "corpo": "<h1>Trump quer mandar<br>petróleo dos EUA<br><span class=\"a\">para refinar na China.</span></h1><div class=\"lead\">Ele falou do plano hoje, na cúpula do G20. <b>O acordo ainda não está fechado.</b> Entenda o que está em jogo e onde isso encosta na gasolina.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">1,5 mi</div><div class=\"lead\" style=\"margin-top:14px\">de barris por dia. É quanto as refinarias da China processaram a menos em novembro, na comparação com um ano antes, segundo a consultoria Rystad.</div><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>EUA</h3><p>O <b>maior produtor</b> de petróleo do mundo.</p></div><div class=\"card\">{{ic:globe}}<h3>China</h3><p>A <b>maior importadora</b> de petróleo do mundo.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">plano</div>",
+   "corpo": "<div class=\"pill\">O que foi dito</div><h2>A proposta,<br><span class=\"a\">em duas linhas.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>A ideia</h3><p>Enviar petróleo bruto dos EUA para ser <b>refinado na China</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>O status</h3><p>Trump disse que espera fechar com Xi Jinping. <b>Não há acordo assinado.</b></p></div></div><div class=\"call\">A fala foi na cúpula do G20, na Flórida, nesta segunda, 14 de dezembro.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">China</div>",
+   "corpo": "<div class=\"pill\">Por que importa</div><h2>A China está<br><span class=\"a\">refinando menos.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Petróleo mais caro</h3><p>A guerra com o Irã encareceu o barril e a China reduziu o refino.</p></div><div class=\"card\">{{ic:users}}<h3>Menos demanda</h3><p>Carro elétrico e transporte público diminuíram o consumo de combustível no país.</p></div></div><div class=\"call\">Antes da guerra, a China era a maior compradora de petróleo do Irã. Com as sanções dos EUA, cortou essas compras.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">datas</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>Como a conversa<br><span class=\"a\">chegou até aqui.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">NOV</div><div class=\"t\"><small>Novembro de 2026</small>EUA, China e Rússia assinam uma declaração simbólica para <b>aumentar a produção de combustível</b></div></div><div class=\"ev\"><div class=\"dot\">11</div><div class=\"t\"><small>11 de dezembro</small>O petróleo Brent cai <b>perto de 6%</b> em um dia</div></div><div class=\"ev\"><div class=\"dot\">14</div><div class=\"t\"><small>14 de dezembro</small>Trump fala do acordo com a China <b>no G20</b></div></div><div class=\"ev\"><div class=\"dot off\">?</div><div class=\"t\"><small>Próximo passo</small>Sem data, volume ou preço divulgados</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Por enquanto,<br><span class=\"a\">é uma intenção.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>Sem detalhes</h3><p>Não há volume, preço nem prazo divulgados.</p></div><div class=\"card\">{{ic:msg}}<h3>Sem a resposta da China</h3><p>As reportagens de hoje não trazem a posição do governo chinês.</p></div></div><div class=\"call\">Os EUA já enviam petróleo bruto à China de vez em quando.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bomba</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>E a gasolina<br><span class=\"a\">no Brasil?</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>O que ajuda</h3><p>Mais combustível no mundo tende a <b>segurar o preço</b> do barril.</p></div><div class=\"card\">{{ic:alert}}<h3>O que pesa aqui</h3><p>O preço na bomba também depende do <b>dólar</b> e dos impostos.</p></div></div><div class=\"call\">O Brent está perto de <b>US$ 86</b> o barril.</div><div class=\"src\">FONTES: REUTERS · MONEY TIMES · BRASIL 247 · INFOMONEY</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você acha que<br>esse acordo<br><span class=\"a\">sai do papel?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

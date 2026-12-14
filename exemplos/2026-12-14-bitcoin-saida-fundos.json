@@ -1,0 +1,45 @@
+{
+ "slug": "bitcoin-saida-fundos",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">BTC</div><div class=\"chip\" style=\"top:250px;right:96px\">−US$ 804 milhões</div><div class=\"chip w\" style=\"top:470px;left:96px\">medo extremo</div>",
+   "corpo": "<h1>Bitcoin volta<br>a US$ 47 mil<br><span class=\"a\">e o dinheiro<br>segue saindo.</span></h1><div class=\"lead\">Os fundos de Bitcoin dos EUA perderam <b>US$ 804 milhões em dezembro</b>. O motivo principal está nos juros americanos.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">804 mi</div><div class=\"lead\" style=\"margin-top:14px\">de dólares. É quanto saiu dos fundos de Bitcoin negociados na bolsa dos EUA em dezembro, até agora.</div><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Preço hoje</h3><p>Perto de <b>US$ 47 mil</b>, em queda de 2% a 3% no dia.</p></div><div class=\"card\">{{ic:coin}}<h3>Em reais</h3><p>Perto de <b>R$ 270 mil</b> por Bitcoin.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">juros</div>",
+   "corpo": "<div class=\"pill\">O gatilho</div><h2>Juro alto nos EUA<br><span class=\"a\">puxa o dinheiro.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>A taxa subiu</h3><p>O banco central dos EUA levou o juro para <b>4% a 4,25%</b> ao ano na semana passada.</p></div><div class=\"card\">{{ic:alert}}<h3>Pode subir mais</h3><p>O mercado vê perto de <b>80% de chance</b> de nova alta em janeiro.</p></div></div><div class=\"call\">Bitcoin não paga juros. Quando o juro sobe, parte do dinheiro prefere a renda fixa em dólar.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">fluxo</div>",
+   "corpo": "<div class=\"pill\">A sequência</div><h2>Para onde foi o dinheiro<br><span class=\"a\">dos fundos.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">6x</div><div class=\"t\"><small>Seis semanas seguidas</small>Saem perto de <b>US$ 7,8 bilhões</b> dos fundos de Bitcoin</div></div><div class=\"ev\"><div class=\"dot\">+</div><div class=\"t\"><small>Semana passada</small>Entram perto de <b>US$ 571 milhões</b>. A sequência é interrompida</div></div><div class=\"ev\"><div class=\"dot\">−</div><div class=\"t\"><small>Quinta e sexta</small>Os resgates <b>voltam</b></div></div><div class=\"ev\"><div class=\"dot off\">HOJE</div><div class=\"t\"><small>14 de dezembro</small>O preço volta para <b>abaixo de US$ 47 mil</b></div></div></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">medo</div>",
+   "corpo": "<div class=\"pill\">O termômetro</div><h2>O mercado está<br><span class=\"a\">em medo extremo.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>6 de 100</h3><p>É a nota de hoje no índice de medo e ganância das criptomoedas.</p></div><div class=\"card\">{{ic:search}}<h3>O que ele mede</h3><p>O humor de quem investe em cripto. <b>Perto de zero é pânico</b>, perto de 100 é euforia.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Medo não diz<br><span class=\"a\">para onde o preço vai.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>Ainda há comprador</h3><p>A entrada de <b>US$ 571 milhões</b> na semana passada mostra que nem todo mundo está saindo.</p></div><div class=\"card\">{{ic:search}}<h3>Ninguém sabe o fundo</h3><p>Previsão de preço erra para os dois lados.</p></div></div><div class=\"call\">Isto não é recomendação de compra nem de venda.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">você</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>Se você tem<br><span class=\"a\">ou quer ter Bitcoin.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Oscila muito</h3><p>Quedas fortes em poucas semanas fazem parte do histórico.</p></div><div class=\"card\">{{ic:shield}}<h3>Dinheiro de longo prazo</h3><p>Dinheiro que você vai precisar logo não combina com um ativo assim.</p></div></div><div class=\"call\">Em reais, o preço também depende do dólar.</div><div class=\"src\">FONTES: EXAME · BITNOTÍCIAS · MERCADO HOJE · KUCOIN</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você compra na queda<br><span class=\"a\">ou espera passar?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
