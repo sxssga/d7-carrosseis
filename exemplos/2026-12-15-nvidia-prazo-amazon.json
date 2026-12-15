@@ -1,0 +1,45 @@
+{
+ "slug": "nvidia-prazo-amazon",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">chips</div><div class=\"chip\" style=\"top:250px;right:96px\">até 364 dias</div><div class=\"chip w\" style=\"top:470px;left:96px\">segundo o Financial Times</div>",
+   "corpo": "<h1>A Nvidia deu<br>1 ano para a Amazon<br><span class=\"a\">pagar pelos chips.</span></h1><div class=\"lead\">A informação é do jornal Financial Times. <b>O normal é receber logo depois da entrega.</b> Entenda o que isso diz sobre a corrida da IA.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">364</div><div class=\"lead\" style=\"margin-top:14px\">dias. É o prazo que a Amazon teria para pagar por chips de IA da Nvidia, segundo pessoas ouvidas pelo jornal.</div><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>O tamanho</h3><p>Um contrato de <b>dezenas de bilhões</b> de dólares.</p></div><div class=\"card\">{{ic:cal}}<h3>Quando</h3><p>Assinado <b>em 2026</b>, segundo a reportagem.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">prazo</div>",
+   "corpo": "<div class=\"pill\">O que foi noticiado</div><h2>Dois clientes,<br><span class=\"a\">dois prazos.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Amazon</h3><p>Até <b>364 dias</b> para pagar pelos chips mais avançados.</p></div><div class=\"card\">{{ic:cal}}<h3>Meta</h3><p><b>90 dias</b>, em um contrato separado.</p></div></div><div class=\"call\">Até a publicação das reportagens, Nvidia, Amazon e Meta <b>não tinham comentado</b>.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">caixa</div>",
+   "corpo": "<div class=\"pill\">Por que importa</div><h2>A Nvidia espera<br><span class=\"a\">mais para receber.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>Está no balanço</h3><p>Desde julho, a empresa informa que oferece prazos de <b>90 dias a 1 ano</b> a grandes clientes.</p></div><div class=\"card\">{{ic:alert}}<h3>A conta cresceu</h3><p>O valor que a Nvidia tem a receber <b>mais que dobrou</b> de janeiro a outubro.</p></div></div><div class=\"call\">O tempo médio para receber subiu para a casa dos <b>60 dias</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">dias</div>",
+   "corpo": "<div class=\"pill\">A comparação</div><h2>Do pagamento rápido<br><span class=\"a\">ao prazo de um ano.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot off\">0</div><div class=\"t\"><small>O costume da Nvidia</small>Receber <b>pouco depois</b> de entregar os chips</div></div><div class=\"ev\"><div class=\"dot\">90</div><div class=\"t\"><small>Meta</small><b>90 dias</b> para pagar</div></div><div class=\"ev\"><div class=\"dot\">364</div><div class=\"t\"><small>Amazon</small>Até <b>364 dias</b> para pagar</div></div></div><div class=\"call\">Amazon e Meta também desenvolvem <b>chips próprios</b> para depender menos da Nvidia.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Prazo longo<br><span class=\"a\">não é calote.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:shield}}<h3>Clientes sólidos</h3><p>A Nvidia diz que só dá esse prazo a empresas com <b>boa nota de crédito</b>.</p></div><div class=\"card\">{{ic:coin}}<h3>A venda conta</h3><p>Segundo o jornal, as vendas entram na <b>receita de 2026</b> normalmente.</p></div></div><div class=\"call\">A agência Reuters informou que <b>não conseguiu confirmar</b> a reportagem de forma independente.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>E o que isso tem<br><span class=\"a\">a ver com você?</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>Peso na bolsa</h3><p>A Nvidia está entre as <b>empresas mais valiosas</b> do mundo e pesa nos índices dos EUA.</p></div><div class=\"card\">{{ic:users}}<h3>Quem investe</h3><p>Fundos e BDRs de tecnologia <b>sentem</b> quando o mercado duvida da IA.</p></div></div><div class=\"call\">Isto não é recomendação de compra nem de venda.</div><div class=\"src\">FONTES: FINANCIAL TIMES · REUTERS · YAHOO FINANCE · THE NEXT WEB</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>A corrida da IA<br>ainda se paga<br><span class=\"a\">ou a conta chegou?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

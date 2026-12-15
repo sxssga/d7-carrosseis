@@ -1,0 +1,45 @@
+{
+ "slug": "decimo-terceiro-segunda-parcela",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">13º</div><div class=\"chip\" style=\"top:250px;right:96px\">até 18 de dezembro</div><div class=\"chip w\" style=\"top:470px;left:96px\">segunda parcela</div>",
+   "corpo": "<h1>R$ 399 bilhões<br>caem na conta<br><span class=\"a\">até sexta-feira.</span></h1><div class=\"lead\">É o prazo da segunda parcela do 13º salário. <b>Ela vem menor que a primeira.</b> Entenda o motivo e quem recebe.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">399</div><div class=\"lead\" style=\"margin-top:14px\">bilhões de reais. É quanto o 13º coloca na economia em 2026, somando as duas parcelas, segundo o Dieese.</div><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Quem recebe</h3><p><b>99,7 milhões</b> de pessoas no país.</p></div><div class=\"card\">{{ic:coin}}<h3>A média</h3><p><b>R$ 3.720</b> por pessoa, no valor cheio.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">prazo</div>",
+   "corpo": "<div class=\"pill\">O prazo</div><h2>Este ano o prazo<br><span class=\"a\">chega antes.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Na lei</h3><p>A segunda parcela vence em <b>20 de dezembro</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>Em 2026</h3><p>Dia 20 cai em um <b>domingo</b>. O depósito tem que sair até sexta, 18.</p></div></div><div class=\"call\">Na prática, o dinheiro tem que estar na conta <b>antes do fim de semana</b>.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">menor</div>",
+   "corpo": "<div class=\"pill\">Por que importa</div><h2>A segunda parcela<br><span class=\"a\">vem menor.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Os descontos</h3><p>INSS e Imposto de Renda são cobrados <b>de uma vez</b>, sobre o valor total.</p></div><div class=\"card\">{{ic:shield}}<h3>Isenção de IR</h3><p>Quem tem renda tributável de até <b>R$ 5 mil</b> não paga IR. O INSS continua.</p></div></div><div class=\"call\">Entre <b>R$ 5 mil e R$ 7.350</b>, o desconto do imposto é reduzido aos poucos.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">datas</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>O 13º de 2026,<br><span class=\"a\">parcela por parcela.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot off\">INSS</div><div class=\"t\"><small>Abril e maio</small>Aposentados e pensionistas receberam <b>adiantado</b></div></div><div class=\"ev\"><div class=\"dot\">1ª</div><div class=\"t\"><small>Novembro</small>Primeira parcela: metade do valor, <b>sem descontos</b></div></div><div class=\"ev\"><div class=\"dot\">2ª</div><div class=\"t\"><small>Até 18 de dezembro</small>Segunda parcela, <b>com INSS e IR</b></div></div></div><div class=\"call\">Cada mês com pelo menos 15 dias trabalhados vale <b>1/12</b> do salário.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Nem todo mundo<br><span class=\"a\">recebe.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Ficam de fora</h3><p>Autônomos, informais sem vínculo e estagiários <b>não têm direito</b> obrigatório.</p></div><div class=\"card\">{{ic:search}}<h3>Benefícios</h3><p>Bolsa Família e BPC <b>não pagam</b> 13º.</p></div></div><div class=\"call\">Quem trabalhou só parte do ano recebe o valor <b>proporcional</b> aos meses trabalhados.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>Com juros a 13,75%,<br><span class=\"a\">a ordem pesa.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Dívida cara</h3><p>Com a Selic alta, o juro do <b>cartão e do cheque especial</b> pesa mais.</p></div><div class=\"card\">{{ic:coin}}<h3>Reserva</h3><p>O mesmo juro alto faz a <b>renda fixa</b> render mais.</p></div></div><div class=\"call\">Isto não é recomendação de investimento.</div><div class=\"src\">FONTES: DIEESE · TERRA · MIX VALE · BANCO CENTRAL</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>O que você<br>vai fazer com<br><span class=\"a\">o seu 13º?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
