@@ -1,0 +1,45 @@
+{
+ "slug": "brasil-nao-assina-g20",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">G20</div><div class=\"chip\" style=\"top:250px;right:96px\">15 de dezembro</div><div class=\"chip w\" style=\"top:470px;left:96px\">tarifa de 12,5%</div>",
+   "corpo": "<h1>O Brasil foi o<br><span class=\"a\">único país a<br>não assinar</span><br>o texto do G20.</h1><div class=\"lead\">A cúpula terminou ontem, na Flórida. <b>O que o Brasil recusou, o que os EUA fizeram</b> e onde isso encosta nas tarifas.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">12,5%</div><div class=\"lead\" style=\"margin-top:14px\">É a tarifa que os EUA aplicam a produtos do Brasil. Ela está no centro da discordância.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Desde julho</h3><p>A tarifa foi anunciada pelos EUA em <b>julho de 2026</b>.</p></div><div class=\"card\">{{ic:search}}<h3>O motivo alegado</h3><p>Uma investigação americana sobre <b>trabalho forçado</b> em cadeias de produção.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">texto</div>",
+   "corpo": "<div class=\"pill\">O que aconteceu</div><h2>Os EUA divulgaram o texto.<br><span class=\"a\">O Brasil não reconhece.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>Os EUA</h3><p>Presidem o G20 em 2026. A Casa Branca publicou a <b>Declaração de Doral</b>.</p></div><div class=\"card\">{{ic:msg}}<h3>O Brasil</h3><p>O Itamaraty disse que <b>não reconhece</b> o texto como declaração dos líderes.</p></div></div><div class=\"call\">Os outros países presentes <b>assinaram</b>.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">motivo</div>",
+   "corpo": "<div class=\"pill\">Por que o Brasil recusou</div><h2>Dois pontos<br><span class=\"a\">da discordância.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>O que ficou de fora</h3><p>Segundo o Itamaraty, o texto não fala de <b>clima</b> nem de <b>transição energética</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>O que entrou</h3><p>Um trecho sobre trabalho forçado que, para o Brasil, <b>legitima as tarifas</b> dos EUA.</p></div></div><div class=\"call\">O G20 costuma decidir por <b>consenso</b>: todos precisam concordar.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">datas</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>Como a disputa<br><span class=\"a\">chegou até aqui.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">JUL</div><div class=\"t\"><small>Julho de 2026</small>EUA anunciam tarifa de <b>12,5%</b> sobre produtos brasileiros</div></div><div class=\"ev\"><div class=\"dot\">14</div><div class=\"t\"><small>14 de dezembro</small>Começa a cúpula do G20, <b>na Flórida</b></div></div><div class=\"ev\"><div class=\"dot\">15</div><div class=\"t\"><small>15 de dezembro</small>A Casa Branca divulga o texto. <b>O Brasil não assina</b></div></div><div class=\"ev\"><div class=\"dot off\">?</div><div class=\"t\"><small>Próximo passo</small>Sem mudança anunciada na tarifa</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">lados</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Cada governo<br><span class=\"a\">conta de um jeito.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>A posição dos EUA</h3><p>Tratam o documento como a <b>declaração do G20</b>, assinada pelos demais.</p></div><div class=\"card\">{{ic:msg}}<h3>A posição do Brasil</h3><p>Diz que buscou acordo e que temas relevantes foram <b>retirados</b> do texto.</p></div></div><div class=\"call\">Lula e Trump <b>não tiveram reunião</b> a dois durante a cúpula.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>Onde isso<br><span class=\"a\">chega em você.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>Exportação</h3><p>Com tarifa, o produto brasileiro fica mais caro nos EUA.</p></div><div class=\"card\">{{ic:users}}<h3>Emprego</h3><p>Quem vende para os EUA sente primeiro.</p></div><div class=\"card\">{{ic:down}}<h3>Dólar</h3><p>Tensão comercial costuma mexer no câmbio.</p></div></div><div class=\"call\">A tarifa de 12,5% <b>continua valendo</b>.</div><div class=\"src\">FONTES: REUTERS · O POVO · TERRA · CLIMAINFO · TV SIM BRASIL</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>O Brasil devia<br>ter assinado<br><span class=\"a\">ou não?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

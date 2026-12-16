@@ -1,0 +1,45 @@
+{
+ "slug": "fim-escala-6x1",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">6x1</div><div class=\"chip\" style=\"top:250px;right:96px\">42 horas por semana</div><div class=\"chip w\" style=\"top:470px;left:96px\">vale desde hoje</div>",
+   "corpo": "<h1>A escala 6x1<br>acaba hoje.<br><span class=\"a\">A jornada cai<br>para 42 horas.</span></h1><div class=\"lead\">A regra nova começou a valer nesta quarta, 16 de dezembro. <b>O que muda na folga, no salário e na escala</b>, em 7 slides.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">42h</div><div class=\"lead\" style=\"margin-top:14px\">por semana. É o novo limite da jornada de trabalho. Até ontem eram 44 horas.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Dois dias de descanso</h3><p>Toda semana, e pagos. Antes a regra garantia <b>um</b>.</p></div><div class=\"card\">{{ic:coin}}<h3>Salário não cai</h3><p>A empresa <b>não pode reduzir</b> o salário por causa da jornada menor.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">STF</div>",
+   "corpo": "<div class=\"pill\">O que aconteceu</div><h2>O STF manteve<br><span class=\"a\">a data de hoje.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>O pedido</h3><p>Entidades de empresas, como CNI e CNC, pediam <b>mais prazo</b> para se adaptar.</p></div><div class=\"card\">{{ic:shield}}<h3>A decisão</h3><p>Por maioria, os ministros <b>negaram o adiamento</b>. O julgamento terminou ontem.</p></div></div><div class=\"call\">A mudança vem da <b>Emenda Constitucional 141</b>, promulgada pelo Congresso em outubro.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">folga</div>",
+   "corpo": "<div class=\"pill\">Por que importa</div><h2>Perto de <span class=\"a\">15 milhões</span> de pessoas trabalham na 6x1.</h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Quem está na 6x1</h3><p>Passa a ter <b>dois dias de folga</b> por semana. A estimativa é do governo.</p></div><div class=\"card\">{{ic:cal}}<h3>Quem já folga dois dias</h3><p>Se a jornada era de 44 horas, ela também <b>cai para 42</b>.</p></div></div><div class=\"call\">Vale para quem tem <b>carteira assinada</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">datas</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>A redução vem<br><span class=\"a\">em duas etapas.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">OUT</div><div class=\"t\"><small>Outubro de 2026</small>O Congresso promulga a emenda que <b>acaba com a 6x1</b></div></div><div class=\"ev\"><div class=\"dot\">16</div><div class=\"t\"><small>16 de dezembro de 2026</small>Jornada máxima de <b>42 horas</b> e dois dias de descanso</div></div><div class=\"ev\"><div class=\"dot\">27</div><div class=\"t\"><small>Dezembro de 2027</small>Jornada máxima cai para <b>40 horas</b></div></div><div class=\"ev\"><div class=\"dot off\">?</div><div class=\"t\"><small>Ainda falta</small>O Congresso definir regras para micro e pequenas empresas</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">custo</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>As empresas pediam<br><span class=\"a\">mais tempo.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>O custo</h3><p>O Banco Central citou o fim da 6x1 como <b>pressão no custo</b> da mão de obra.</p></div><div class=\"card\">{{ic:cal}}<h3>O dia pode ficar maior</h3><p>Sem acordo coletivo, as 42 horas podem ir em 5 dias de <b>até 8h24</b>, sem hora extra.</p></div></div><div class=\"call\">Sindicatos e empresas têm <b>90 dias</b> para renegociar os acordos.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>O que muda<br><span class=\"a\">para você.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:cal}}<h3>Sua folga</h3><p>Duas por semana, uma de preferência no domingo.</p></div><div class=\"card\">{{ic:coin}}<h3>Seu salário</h3><p>Não pode ser reduzido.</p></div><div class=\"card\">{{ic:search}}<h3>Sua escala</h3><p>Pode mudar de dia e de horário.</p></div></div><div class=\"call\">Comércio e serviços que abrem todo dia vão ter que <b>reorganizar as escalas</b>.</div><div class=\"src\">FONTES: EXAME · NSC TOTAL · TVT NEWS · CARTACAPITAL · DIÁRIO DA MANHÃ</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Jornada menor:<br>o que muda<br><span class=\"a\">no seu trabalho?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
