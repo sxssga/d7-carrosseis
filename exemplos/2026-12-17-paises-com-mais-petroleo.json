@@ -1,0 +1,45 @@
+{
+ "slug": "paises-com-mais-petroleo",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">top 15</div><div class=\"chip\" style=\"top:250px;right:96px\">303 bilhões de barris</div><div class=\"chip w\" style=\"top:470px;left:96px\">OPEP · reservas provadas</div>",
+   "corpo": "<h1>Os países com mais<br>petróleo do mundo.<br><span class=\"a\">O Brasil é só o 15º.</span></h1><div class=\"lead\">O ranking das <b>reservas provadas</b>, quem está no topo e por que ter mais petróleo não é lucrar mais.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">1º lugar · Venezuela</div><div class=\"huge\">303 bi</div><div class=\"lead\" style=\"margin-top:14px\">de barris. É a maior reserva de petróleo do planeta.</div><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>O que é reserva provada</h3><p>É o petróleo que já foi encontrado e que dá para extrair com a tecnologia de hoje.</p></div><div class=\"card\">{{ic:globe}}<h3>À frente dos sauditas</h3><p>São perto de <b>36 bilhões de barris</b> a mais que a Arábia Saudita.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">2 a 7</div>",
+   "corpo": "<div class=\"pill\">Do 2º ao 7º</div><h2>Quem vem <span class=\"a\">logo atrás.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">02</div><div class=\"t\"><small>Arábia Saudita</small>Perto de <b>267 bilhões</b> de barris</div></div><div class=\"ev\"><div class=\"dot\">03</div><div class=\"t\"><small>Irã</small>Perto de <b>209 bilhões</b> de barris</div></div><div class=\"ev\"><div class=\"dot\">4·5</div><div class=\"t\"><small>Canadá e Iraque</small>Perto de <b>163</b> e <b>145 bilhões</b></div></div><div class=\"ev\"><div class=\"dot off\">6·7</div><div class=\"t\"><small>Emirados Árabes e Kuwait</small>Perto de <b>113</b> e <b>102 bilhões</b></div></div></div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">Brasil</div>",
+   "corpo": "<div class=\"pill\">15º lugar · Brasil</div><h2>O Brasil tem perto de<br><span class=\"a\">16 bilhões de barris.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Longe do topo</h3><p>A Venezuela tem perto de <b>19 vezes</b> mais petróleo no subsolo.</p></div><div class=\"card\">{{ic:cal}}<h3>A conta mais nova</h3><p>A ANP, agência do governo, conta perto de <b>17,5 bilhões</b> no fim de 2025.</p></div></div><div class=\"call\">A maior parte está no <b>pré-sal</b>: perto de 82% das reservas provadas.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">por dia</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Ter petróleo não é<br><span class=\"a\">produzir petróleo.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>EUA</h3><p>Mais de <b>13 milhões</b> de barris por dia. É o 1º do mundo.</p></div><div class=\"card\">{{ic:coin}}<h3>Brasil</h3><p>Perto de <b>3,7 milhões</b> de barris por dia. É o 9º.</p></div><div class=\"card\">{{ic:coin}}<h3>Venezuela</h3><p>Perto de <b>1 milhão</b> de barris por dia.</p></div></div><div class=\"call\">O Brasil produz <b>mais de três vezes</b> o que a Venezuela produz.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">por quê</div>",
+   "corpo": "<div class=\"pill\">Por que isso acontece</div><h2>O maior estoque do mundo <span class=\"a\">quase não sai do chão.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Petróleo pesado</h3><p>Boa parte do óleo da Venezuela é muito grosso. É <b>caro de extrair</b> e de refinar.</p></div><div class=\"card\">{{ic:shield}}<h3>Sanções e pouco investimento</h3><p>Anos de restrições e de falta de dinheiro derrubaram a produção.</p></div></div><div class=\"call\">Reserva é o que está guardado. O que gera renda é o que se <b>tira e vende</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>O que isso muda<br><span class=\"a\">para o brasileiro.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>O preço vem de fora</h3><p>O valor do barril lá fora e o dólar pesam na <b>gasolina e no diesel</b> daqui.</p></div><div class=\"card\">{{ic:cal}}<h3>Dura perto de 13 anos</h3><p>É quanto a reserva do Brasil cobre no ritmo atual, <b>sem novas descobertas</b>.</p></div></div><div class=\"call\">Os números são de <b>reservas provadas</b> e estão arredondados.</div><div class=\"src\">FONTES: OPEP (BOLETIM 2025) · ANP · EIA · WORLDOMETER</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>O Brasil deveria <span class=\"a\">procurar mais petróleo</span> ou apostar em outra energia?</h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
