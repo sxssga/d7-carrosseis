@@ -1,0 +1,45 @@
+{
+ "slug": "salario-minimo-2027",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">mínimo</div><div class=\"chip\" style=\"top:250px;right:96px\">+ R$ 122 por mês</div><div class=\"chip w\" style=\"top:470px;left:96px\">a partir de janeiro</div>",
+   "corpo": "<h1>O salário mínimo<br>de 2027 deve ser<br><span class=\"a\">R$ 1.743.</span></h1><div class=\"lead\">O Orçamento de 2027 avançou hoje no Congresso. Veja <b>como a conta foi feita</b>, o que ainda falta e quem sente no bolso.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">1.743</div><div class=\"lead\" style=\"margin-top:14px\">reais. É o salário mínimo previsto para 2027.<br>Hoje, o valor é R$ 1.621.</div><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>O aumento</h3><p><b>R$ 122</b> a mais por mês. É uma alta perto de <b>7,5%</b>.</p></div><div class=\"card\">{{ic:cal}}<h3>No ano</h3><p>Perto de <b>R$ 1.586</b> a mais em 12 meses, contando o 13º.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">hoje</div>",
+   "corpo": "<div class=\"pill\">O que aconteceu</div><h2>O Orçamento de 2027<br><span class=\"a\">avançou hoje.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Passou na comissão</h3><p>A Comissão Mista de Orçamento aprovou o texto nesta quinta, <b>17 de dezembro</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>O que falta</h3><p>O voto final de deputados e senadores e o <b>decreto do presidente</b> com o valor.</p></div></div><div class=\"call\">O projeto foi escrito com <b>R$ 1.741</b>. Com a inflação fechada, a conta dá <b>R$ 1.743</b>.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">conta</div>",
+   "corpo": "<div class=\"pill\">Como a conta é feita</div><h2>O reajuste tem<br><span class=\"a\">duas partes.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>A inflação</h3><p>O INPC subiu <b>4,89%</b> em 12 meses até novembro. Isso dá perto de <b>R$ 79</b>.</p></div><div class=\"card\">{{ic:coin}}<h3>O ganho real</h3><p>Mais <b>2,5%</b>, ligado ao crescimento do PIB de 2025. Isso dá perto de <b>R$ 43</b>.</p></div></div><div class=\"call\">A lei limita o ganho acima da inflação a <b>2,5% ao ano</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">anos</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>O mínimo,<br><span class=\"a\">ano a ano.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot off\">24</div><div class=\"t\"><small>2024</small><b>R$ 1.412</b></div></div><div class=\"ev\"><div class=\"dot off\">25</div><div class=\"t\"><small>2025</small><b>R$ 1.518</b></div></div><div class=\"ev\"><div class=\"dot\">26</div><div class=\"t\"><small>2026 · valor atual</small><b>R$ 1.621</b></div></div><div class=\"ev\"><div class=\"dot\">27</div><div class=\"t\"><small>2027 · previsto</small><b>R$ 1.743</b></div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">custo</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>O aumento também<br><span class=\"a\">tem custo.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>MEI paga mais</h3><p>A contribuição mensal ao INSS sobe de <b>R$ 81,05</b> para <b>R$ 87,15</b>.</p></div><div class=\"card\">{{ic:shield}}<h3>Gasto do governo</h3><p>Aposentadorias e benefícios ligados ao mínimo <b>sobem junto</b>.</p></div></div><div class=\"call\">O Banco Central prevê inflação de <b>5,1%</b> em 2027. Ela come parte do ganho.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>Quem sente<br><span class=\"a\">no bolso.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:users}}<h3>INSS</h3><p>Aposentadoria e pensão no piso vão a <b>R$ 1.743</b>.</p></div><div class=\"card\">{{ic:shield}}<h3>BPC</h3><p>O benefício também passa a <b>R$ 1.743</b>.</p></div><div class=\"card\">{{ic:coin}}<h3>Seguro</h3><p>A parcela mínima do seguro-desemprego sobe junto.</p></div></div><div class=\"call\">O valor novo vale a partir de <b>1º de janeiro</b> e aparece no pagamento de <b>fevereiro</b>.</div><div class=\"src\">FONTES: AGÊNCIA SENADO · INVESTIDOR10 · CAMPO GRANDE NEWS · BANCO CENTRAL</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>R$ 122 a mais<br>por mês <span class=\"a\">fazem<br>diferença para você?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
