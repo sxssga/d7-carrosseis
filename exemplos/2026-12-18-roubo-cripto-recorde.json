@@ -1,0 +1,45 @@
+{
+ "slug": "roubo-cripto-recorde",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">hack</div><div class=\"chip\" style=\"top:250px;right:96px\">US$ 10 bilhões</div><div class=\"chip w\" style=\"top:470px;left:96px\">o dobro de 2025</div>",
+   "corpo": "<h1>2026 bateu o recorde<br>de roubo de<br><span class=\"a\">criptomoedas.</span></h1><div class=\"lead\">Foram mais de <b>US$ 10 bilhões</b> no ano, segundo a Chainalysis. Um único ataque explica a maior parte.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">10 bi</div><div class=\"lead\" style=\"margin-top:14px\">de dólares roubados em 2026, até dezembro.<br>São perto de R$ 57 bilhões.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Em 2025</h3><p>Foram perto de <b>US$ 4,3 bilhões</b>. O valor mais que dobrou.</p></div><div class=\"card\">{{ic:alert}}<h3>Mais ataques</h3><p>Mais de <b>350</b> no ano. É quase o triplo de 2025.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">65%</div>",
+   "corpo": "<div class=\"pill\">O gatilho</div><h2>Um ataque só levou<br><span class=\"a\">US$ 6,4 bilhões.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>A Binance</h3><p>A maior corretora do mundo foi atacada em <b>outubro</b>. É o maior roubo do ano.</p></div><div class=\"card\">{{ic:search}}<h3>O peso no total</h3><p>Esse caso sozinho responde por perto de <b>65%</b> das perdas de 2026.</p></div></div><div class=\"call\">É mais do que tudo o que foi roubado em <b>2025 inteiro</b>.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">quem</div>",
+   "corpo": "<div class=\"pill\">Por que importa</div><h2>A maior parte tem<br><span class=\"a\">um mesmo suspeito.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>Coreia do Norte</h3><p>Grupos ligados ao país levaram perto de <b>US$ 8 bilhões</b> em 41 ataques.</p></div><div class=\"card\">{{ic:users}}<h3>A fatia cresceu</h3><p>Eram <b>15%</b> das perdas com ataques em 2021. Em 2026, são <b>86%</b>.</p></div></div><div class=\"call\">A atribuição é da Chainalysis, empresa que rastreia transações de cripto.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">2026</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>Como o ano chegou<br><span class=\"a\">ao recorde.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot off\">25</div><div class=\"t\"><small>2025 · ano inteiro</small>Perto de <b>US$ 4,3 bilhões</b> roubados</div></div><div class=\"ev\"><div class=\"dot\">jul</div><div class=\"t\"><small>Julho de 2026</small>Carteira Coldcard: perto de <b>US$ 116 milhões</b></div></div><div class=\"ev\"><div class=\"dot\">out</div><div class=\"t\"><small>Outubro de 2026</small>Binance: <b>US$ 6,4 bilhões</b></div></div><div class=\"ev\"><div class=\"dot\">dez</div><div class=\"t\"><small>Dezembro de 2026</small>O ano passa de <b>US$ 10 bilhões</b></div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>O que ainda<br><span class=\"a\">não está provado.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>O papel da IA</h3><p>A Chainalysis vê sinais de automação, mas <b>não confirma</b> o uso de IA.</p></div><div class=\"card\">{{ic:alert}}<h3>Um caso distorce</h3><p>Tirando o maior caso de cada ano, a alta é de pouco mais de <b>US$ 500 milhões</b>.</p></div></div><div class=\"call\">O total é uma estimativa e vai até o começo de dezembro.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>O risco de cripto<br><span class=\"a\">não é só o preço.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:shield}}<h3>Na corretora</h3><p>Você depende da <b>segurança da empresa</b> que guarda as moedas.</p></div><div class=\"card\">{{ic:coin}}<h3>Na carteira própria</h3><p>Você depende do <b>aparelho e das suas senhas</b>. A Coldcard é desse tipo.</p></div></div><div class=\"call\">Isto não é recomendação de investimento.</div><div class=\"src\">FONTES: CHAINALYSIS · EXAME · COINTELEGRAPH · SPACEMONEY</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você confia em<br>deixar cripto<br><span class=\"a\">na corretora?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
