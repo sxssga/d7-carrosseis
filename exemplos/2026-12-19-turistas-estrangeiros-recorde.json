@@ -1,0 +1,45 @@
+{
+ "slug": "turistas-estrangeiros-recorde",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">turismo</div><div class=\"chip\" style=\"top:250px;right:96px\">R$ 55,5 bilhões</div><div class=\"chip w\" style=\"top:470px;left:96px\">janeiro a novembro</div>",
+   "corpo": "<h1>Turistas estrangeiros<br>nunca gastaram tanto<br><span class=\"a\">no Brasil.</span></h1><div class=\"lead\">Foram <b>R$ 55,5 bilhões</b> em 2026, até novembro. É recorde, segundo o Ministério do Turismo.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">55,5 bi</div><div class=\"lead\" style=\"margin-top:14px\">de reais gastos de janeiro a novembro.<br>São perto de US$ 10,1 bilhões.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Em 2025</h3><p>Foram <b>R$ 51,7 bilhões</b> no mesmo período.</p></div><div class=\"card\">{{ic:coin}}<h3>A alta</h3><p>Perto de <b>7,9%</b> de um ano para o outro.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">8 mi</div>",
+   "corpo": "<div class=\"pill\">O gatilho</div><h2>Veio mais gente<br><span class=\"a\">de fora.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>8,27 milhões</h3><p>É o número de visitantes em 11 meses. Já iguala <b>2025 inteiro</b>.</p></div><div class=\"card\">{{ic:globe}}<h3>De avião</h3><p>Perto de <b>72%</b> chegaram por via aérea. São quase 6 milhões de pessoas.</p></div></div><div class=\"call\">Só em novembro foram perto de <b>675 mil</b> chegadas, o segundo maior novembro da série.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">dólar</div>",
+   "corpo": "<div class=\"pill\">Por que importa</div><h2>Turista de fora<br><span class=\"a\">traz dólar.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>Dinheiro novo</h3><p>O que o estrangeiro gasta aqui é dinheiro que <b>entra no país</b>.</p></div><div class=\"card\">{{ic:users}}<h3>Emprego</h3><p>O gasto vai para hotel, restaurante, transporte e comércio.</p></div></div><div class=\"call\">A meta do governo para 2027 era <b>US$ 8,2 bilhões</b>. Já foi batida um ano antes.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">mapa</div>",
+   "corpo": "<div class=\"pill\">De onde e para onde</div><h2>Para onde<br><span class=\"a\">eles foram.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">SP</div><div class=\"t\"><small>São Paulo</small>Perto de <b>2,56 milhões</b> de chegadas</div></div><div class=\"ev\"><div class=\"dot\">RJ</div><div class=\"t\"><small>Rio de Janeiro</small>Perto de <b>2,19 milhões</b>, alta de 10,8%</div></div><div class=\"ev\"><div class=\"dot\">NE</div><div class=\"t\"><small>Nordeste</small>Perto de <b>561 mil</b>, alta de 30,3%</div></div><div class=\"ev\"><div class=\"dot off\">CN</div><div class=\"t\"><small>Visitantes da China</small>Mais de <b>172 mil</b>, alta de 82,6%</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>O dinheiro ainda fica<br><span class=\"a\">em poucos lugares.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>Sudeste concentra</h3><p>A região recebeu perto de <b>58%</b> de todas as chegadas do país.</p></div><div class=\"card\">{{ic:down}}<h3>Norte recebe pouco</h3><p>O Pará teve perto de <b>37 mil</b> entradas e o Acre, 22 mil.</p></div></div><div class=\"call\">O valor é em reais e <b>não desconta a inflação</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>O que isso muda<br><span class=\"a\">para o brasileiro.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Mais trabalho</h3><p>Cidade que recebe turista tem mais vaga em <b>serviço e comércio</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>Preço na alta</h3><p>Mais procura pode <b>encarecer</b> hospedagem e passeio na temporada.</p></div></div><div class=\"call\">Os números vão de <b>janeiro a novembro</b>. Dezembro ainda não entrou na conta.</div><div class=\"src\">FONTES: MINISTÉRIO DO TURISMO · AGÊNCIA BRASIL · CARTACAPITAL</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>A sua cidade<br>recebe turista<br><span class=\"a\">de fora do país?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
