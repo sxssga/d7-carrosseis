@@ -1,0 +1,45 @@
+{
+ "slug": "bitcoin-sobe-6",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">BTC</div><div class=\"chip\" style=\"top:250px;right:96px\">US$ 47 mil</div><div class=\"chip w\" style=\"top:470px;left:96px\">medo extremo</div>",
+   "corpo": "<h1>O Bitcoin subiu 6%<br>em um dia.<br><span class=\"a\">E ainda vale menos<br>da metade do topo.</span></h1><div class=\"lead\">O preço voltou para perto de <b>US$ 47 mil</b> neste sábado. Veja o que puxou a alta e por que ela ainda não muda o quadro.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">47 mil</div><div class=\"lead\" style=\"margin-top:14px\">dólares. É o preço do Bitcoin neste sábado.<br>São perto de R$ 267 mil.</div><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>No dia</h3><p>Mais de <b>6%</b> de alta em 24 horas.</p></div><div class=\"card\">{{ic:cal}}<h3>Desde quarta</h3><p>Mais de <b>10%</b> acima da mínima de US$ 42,5 mil.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">alta</div>",
+   "corpo": "<div class=\"pill\">O gatilho</div><h2>Quem apostava na queda<br><span class=\"a\">teve que comprar.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Apostas desfeitas</h3><p>Com o preço subindo, apostas na queda foram <b>fechadas à força</b>.</p></div><div class=\"card\">{{ic:coin}}<h3>Fundos dos EUA</h3><p>Entraram perto de <b>US$ 12,6 milhões</b> na sexta, após seis dias de saída.</p></div></div><div class=\"call\">Para fechar uma aposta na queda, é preciso <b>comprar</b>. Isso empurra o preço para cima.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">risco</div>",
+   "corpo": "<div class=\"pill\">Por que importa</div><h2>As apostas grandes<br><span class=\"a\">encolheram.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Na bolsa de Chicago</h3><p>Os contratos de Bitcoin em aberto caíram de <b>US$ 18,5 bilhões</b> para <b>US$ 4,5 bilhões</b>.</p></div><div class=\"card\">{{ic:search}}<h3>Menor em dois anos</h3><p>Segundo a CryptoQuant, é o nível mais baixo em mais de dois anos.</p></div></div><div class=\"call\">Parte da queda é o preço menor. Outra parte é gente <b>arriscando menos</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">topo</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>Do topo<br><span class=\"a\">até hoje.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot off\">25</div><div class=\"t\"><small>Outubro de 2025</small>Recorde: perto de <b>US$ 126 mil</b></div></div><div class=\"ev\"><div class=\"dot\">16</div><div class=\"t\"><small>Quarta, 16 de dezembro</small>Mínima da semana: perto de <b>US$ 42,5 mil</b></div></div><div class=\"ev\"><div class=\"dot\">19</div><div class=\"t\"><small>Sábado, 19 de dezembro</small>Volta para perto de <b>US$ 47 mil</b></div></div></div><div class=\"call\">Do recorde até hoje, a queda passa de <b>60%</b>.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Um dia de alta<br><span class=\"a\">não vira o jogo.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Medo extremo</h3><p>O índice que mede o humor do mercado está em <b>12</b>, numa escala até 100.</p></div><div class=\"card\">{{ic:users}}<h3>Falta comprador novo</h3><p>Alta puxada por aposta desfeita <b>não é</b> dinheiro novo entrando.</p></div></div><div class=\"call\">Analistas dizem que a recuperação pede <b>compra de verdade</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>Para quem tem<br><span class=\"a\">ou pensa em ter.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Oscila muito</h3><p>O que sobe 6% em um dia pode <b>cair 6%</b> no outro.</p></div><div class=\"card\">{{ic:coin}}<h3>Juro alto pesa</h3><p>EUA e Japão subiram os juros em dezembro. Isso tira dinheiro de <b>ativos de risco</b>.</p></div></div><div class=\"call\">Isto não é recomendação de investimento.</div><div class=\"src\">FONTES: BITNOTÍCIAS · BITCOIN.COM · CRYPTOQUANT · COINGLASS</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você acha que<br>o Bitcoin <span class=\"a\">já chegou<br>ao fundo?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
