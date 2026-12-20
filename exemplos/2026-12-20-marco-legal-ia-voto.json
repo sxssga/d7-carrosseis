@@ -1,0 +1,45 @@
+{
+ "slug": "marco-legal-ia-voto",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">IA</div><div class=\"chip\" style=\"top:250px;right:96px\">segunda, 21/12</div><div class=\"chip w\" style=\"top:470px;left:96px\">PL 2338</div>",
+   "corpo": "<h1>A lei da inteligência<br>artificial vai a voto<br><span class=\"a\">amanhã no Congresso.</span></h1><div class=\"lead\">A Câmara deve votar o <b>marco legal da IA</b> nesta segunda. Veja o que está no texto, quem apoia e quem critica.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">2%</div><div class=\"lead\" style=\"margin-top:14px\">do faturamento mundial do grupo. É o teto da multa por infração no texto da Câmara.</div><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>Sem limite em reais</h3><p>O texto do Senado tinha teto de <b>R$ 50 milhões</b>. A Câmara tirou.</p></div><div class=\"card\">{{ic:cal}}<h3>Quando começa</h3><p>As multas só valem <b>12 meses</b> depois de a lei ser publicada.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">voto</div>",
+   "corpo": "<div class=\"pill\">O que acontece amanhã</div><h2>A votação está marcada<br><span class=\"a\">para as 10h.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Na Câmara</h3><p>O projeto está na pauta do plenário desta segunda, <b>21 de dezembro</b>.</p></div><div class=\"card\">{{ic:msg}}<h3>No Senado</h3><p>Se o texto mudar, volta aos senadores. Eles podem votar <b>no mesmo dia</b>.</p></div></div><div class=\"call\">A urgência do projeto passou na Câmara por <b>298 votos a 154</b>, no dia 16.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">regras</div>",
+   "corpo": "<div class=\"pill\">O que está no texto</div><h2>Três pontos<br><span class=\"a\">do projeto.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:alert}}<h3>Proibições</h3><p>Alguns usos de IA ficam <b>proibidos</b>.</p></div><div class=\"card\">{{ic:shield}}<h3>Alto risco</h3><p>Usos mais sensíveis têm <b>regras extras</b>.</p></div><div class=\"card\">{{ic:coin}}<h3>Autores</h3><p>Quem treina IA com obras tem que <b>pagar</b> aos donos.</p></div></div><div class=\"call\">A coordenação fica com um conselho ligado à <b>Casa Civil</b>. A ANPD cuida da IA generativa.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">datas</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>O caminho<br><span class=\"a\">do projeto.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot off\">24</div><div class=\"t\"><small>Dezembro de 2024</small>O <b>Senado</b> aprova o projeto</div></div><div class=\"ev\"><div class=\"dot\">16</div><div class=\"t\"><small>16 de dezembro de 2026</small>A Câmara aprova a <b>urgência</b></div></div><div class=\"ev\"><div class=\"dot\">21</div><div class=\"t\"><small>21 de dezembro de 2026</small>Votação marcada no <b>plenário</b></div></div><div class=\"ev\"><div class=\"dot off\">+</div><div class=\"t\"><small>Depois</small>Senado de novo e <b>sanção</b> do presidente</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">debate</div>",
+   "corpo": "<div class=\"pill\">Os dois lados</div><h2>O texto<br><span class=\"a\">divide opiniões.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Quem apoia</h3><p>A urgência teve <b>298 votos</b>. Há quem veja avanço no crédito para criar IA no país.</p></div><div class=\"card\">{{ic:msg}}<h3>Quem critica</h3><p>Três partidos pediram <b>obstrução</b>. Advogados temem a multa sobre a receita mundial.</p></div></div><div class=\"call\">Um estudo do ITS-Rio diz que a Câmara mudou <b>81%</b> do texto do Senado.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">você</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>O que muda<br><span class=\"a\">se for aprovado.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Na publicação</h3><p>As <b>proibições</b> e a nova estrutura de fiscalização valem de imediato.</p></div><div class=\"card\">{{ic:shield}}<h3>Um ano depois</h3><p>Entram as regras de alto risco, os <b>direitos de quem é afetado</b> e as multas.</p></div></div><div class=\"call\">Se a votação não terminar até terça, o projeto fica para <b>2027</b>.</div><div class=\"src\">FONTES: O TEMPO · TV SIM BRASIL · MAIS REGIÃO · ITS-RIO</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>O Brasil precisa<br>de uma lei só para<br><span class=\"a\">inteligência artificial?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
