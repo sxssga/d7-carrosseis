@@ -1,0 +1,45 @@
+{
+ "slug": "ormuz-petroleo-90",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">Ormuz</div><div class=\"chip\" style=\"top:250px;right:96px\">Brent na casa dos US$ 90</div><div class=\"chip w\" style=\"top:470px;left:96px\">2 navios atingidos</div>",
+   "corpo": "<h1>Dois navios atingidos<br>em Ormuz. <span class=\"a\">E o petróleo<br>passou de US$ 90.</span></h1><div class=\"lead\">Um petroleiro e um graneleiro pegaram fogo na rota de petróleo mais importante do mundo. <b>Entenda onde isso encosta no seu bolso.</b></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">US$ 90</div><div class=\"lead\" style=\"margin-top:14px\">É a casa em que o barril do tipo Brent abriu a semana, depois de subir <b>perto de 6%</b> na semana passada.</div><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>2 navios</h3><p>Um petroleiro e um graneleiro, atingidos com <b>cerca de 90 minutos</b> de diferença.</p></div><div class=\"card\">{{ic:shield}}<h3>Sem feridos</h3><p>No petroleiro, o fogo foi apagado, <b>sem vítimas nem vazamento</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">fogo</div>",
+   "corpo": "<div class=\"pill\">O que aconteceu</div><h2>Dois ataques<br><span class=\"a\">na mesma noite.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Os navios</h3><p>Projéteis atingiram a lateral do graneleiro e a proa do petroleiro. <b>Os dois pegaram fogo.</b></p></div><div class=\"card\">{{ic:search}}<h3>Quem atirou</h3><p><b>Ainda não se sabe.</b> A agência marítima britânica, que confirmou os casos, investiga.</p></div></div><div class=\"call\">Foi na virada de domingo para segunda, 21 de dezembro, no Estreito de Ormuz.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">rota</div>",
+   "corpo": "<div class=\"pill\">Por que importa</div><h2>Ormuz é a torneira<br><span class=\"a\">do petróleo.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>Um quinto do mundo</h3><p>Antes da guerra, perto de <b>20% do petróleo</b> do planeta passava por ali.</p></div><div class=\"card\">{{ic:down}}<h3>Menos navios</h3><p>Desde o começo da guerra com o Irã, o fluxo está <b>bem abaixo do normal</b>.</p></div></div><div class=\"call\">Cada ataque deixa o frete e o seguro mais caros. E isso entra no preço do barril.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">datas</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>Uma semana<br><span class=\"a\">de alta.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">17</div><div class=\"t\"><small>17 de dezembro</small>Novos ataques no Golfo Pérsico. O petróleo sobe <b>mais de 3%</b> em um dia</div></div><div class=\"ev\"><div class=\"dot\">18</div><div class=\"t\"><small>18 de dezembro</small>O Brent fecha a semana com alta <b>perto de 6%</b></div></div><div class=\"ev\"><div class=\"dot\">21</div><div class=\"t\"><small>21 de dezembro</small>Dois navios atingidos em Ormuz. Brent na casa dos <b>US$ 90</b></div></div><div class=\"ev\"><div class=\"dot off\">?</div><div class=\"t\"><small>Próximo passo</small>A autoria dos ataques segue sob investigação</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>O preço subiu,<br><span class=\"a\">mas não disparou.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Voltou um pouco</h3><p>Ao longo da manhã, o Brent chegou a recuar para <b>abaixo de US$ 90</b>.</p></div><div class=\"card\">{{ic:coin}}<h3>Petróleo não falta</h3><p>Para analistas, o problema é a <b>dúvida sobre a entrega</b>, não a falta de barris.</p></div></div><div class=\"call\">A Arábia Saudita também relatou um ataque a um porto no fim de semana e disse que a operação não parou.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bomba</div>",
+   "corpo": "<div class=\"pill\">Na vida real</div><h2>E a gasolina<br><span class=\"a\">no Brasil?</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>O que pesa</h3><p>O preço nas refinarias acompanha o <b>barril</b> e o <b>dólar</b>, que fechou a sexta em R$ 5,66.</p></div><div class=\"card\">{{ic:cal}}<h3>O que segura</h3><p>A Petrobras <b>não anunciou reajuste</b>. O repasse não é automático.</p></div></div><div class=\"call\">Petróleo caro por muito tempo costuma chegar ao frete e, depois, ao supermercado.</div><div class=\"src\">FONTES: UKMTO · O TEMPO · INVEZZ · XTB · TV SIM BRASIL</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você acha que<br>a gasolina sobe<br><span class=\"a\">antes do Ano Novo?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
