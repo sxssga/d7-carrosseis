@@ -1,0 +1,45 @@
+{
+ "slug": "ipca15-fecha-2026",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">preço</div><div class=\"chip\" style=\"top:250px;right:96px\">0,67% em dezembro</div><div class=\"chip w\" style=\"top:470px;left:96px\">teto da meta: 4,5%</div>",
+   "corpo": "<h1>A prévia da inflação<br>fechou 2026 em 5,08%.<br><span class=\"a\">Acima do teto<br>da meta.</span></h1><div class=\"lead\">O IBGE divulgou hoje o <b>IPCA-15 de dezembro</b>. Veja o que mais subiu e o que isso muda para você.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">5,08%</div><div class=\"lead\" style=\"margin-top:14px\">é quanto o IPCA-15 subiu em 2026.</div><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Acima do teto</h3><p>A meta é de <b>3%</b>, com tolerância até <b>4,5%</b>.</p></div><div class=\"card\">{{ic:cal}}<h3>Mais que em 2025</h3><p>No ano passado, o IPCA-15 fechou em <b>4,41%</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">mês</div>",
+   "corpo": "<div class=\"pill\">O que aconteceu em dezembro</div><h2>A prévia subiu 0,67%.<br><span class=\"a\">Em novembro, 0,22%.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>Alimentação</h3><p>Alta de <b>1,34%</b> no mês.</p></div><div class=\"card\">{{ic:globe}}<h3>Transportes</h3><p>Alta de <b>0,78%</b> no mês.</p></div><div class=\"card\">{{ic:shield}}<h3>Habitação</h3><p>Alta de <b>0,65%</b> no mês.</p></div></div><div class=\"call\">Esses três grupos respondem por <b>cerca de 82%</b> da alta de dezembro.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">feira</div>",
+   "corpo": "<div class=\"pill\">O que mais subiu</div><h2>Os preços que<br><span class=\"a\">puxaram o mês.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">01</div><div class=\"t\"><small>Tomate</small>Alta de <b>16,52%</b></div></div><div class=\"ev\"><div class=\"dot\">02</div><div class=\"t\"><small>Cebola</small>Alta de <b>15,76%</b></div></div><div class=\"ev\"><div class=\"dot\">03</div><div class=\"t\"><small>Passagem aérea</small>Alta de <b>12,47%</b></div></div><div class=\"ev\"><div class=\"dot\">04</div><div class=\"t\"><small>Batata-inglesa</small>Alta de <b>11,81%</b></div></div></div><div class=\"call\">Carnes subiram <b>2,47%</b> e a conta de luz, <b>1,39%</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Inflação acima do teto</div></div><div class=\"stem\"></div><div class=\"node b\">Menos espaço para cortar juros</div></div><div class=\"pill\">Por que importa</div><h2>Inflação alta <span class=\"a\">segura os juros.</span></h2><div class=\"lead\">O Banco Central usa os juros para trazer a inflação de volta à meta. Com o índice <b>acima de 4,5%</b>, fica mais difícil baixar a taxa. E juro alto encarece <b>cartão, financiamento e empréstimo</b>.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>O número veio<br><span class=\"a\">como o mercado esperava.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>É uma prévia</h3><p>O IPCA-15 mede os preços até o meio do mês. O <b>IPCA oficial</b> de 2026 sai em janeiro.</p></div><div class=\"card\">{{ic:down}}<h3>Teve queda também</h3><p>Artigos de residência ficaram <b>0,35%</b> mais baratos em dezembro.</p></div></div><div class=\"call\">A projeção dos analistas era de <b>0,67% no mês</b> e <b>5,08% no ano</b>. Foi o que saiu.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E no seu bolso?</div><h2>Onde você <span class=\"a\">sente isso.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>Mercado</h3><p>Alimentos subiram <b>8,13%</b> no ano.</p></div><div class=\"card\">{{ic:globe}}<h3>Viagem</h3><p>Passagem aérea <b>12,47%</b> mais cara no mês.</p></div><div class=\"card\">{{ic:cal}}<h3>Crédito</h3><p>Juro alto por mais tempo.</p></div></div><div class=\"call\">Alimentação foi o grupo que <b>mais subiu</b> em 2026.</div><div class=\"src\">FONTES: IBGE · MONEY TIMES · SBT NEWS · TRADEMAP · O FLUMINENSE</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>O que mais pesou no seu bolso <span class=\"a\">em dezembro?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

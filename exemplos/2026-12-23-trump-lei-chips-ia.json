@@ -1,0 +1,45 @@
+{
+ "slug": "trump-lei-chips-ia",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">chips</div><div class=\"chip\" style=\"top:250px;right:96px\">331 a 0 na Câmara</div><div class=\"chip w\" style=\"top:470px;left:96px\">prazo: 1º de janeiro</div>",
+   "corpo": "<h1>Trump pode vetar<br>a lei dos chips de IA.<br><span class=\"a\">O Brasil já está<br>na lista.</span></h1><div class=\"lead\">O Congresso dos EUA aprovou a lei <b>sem nenhum voto contra</b>. Agora a decisão é do presidente.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">331 a 0</div><div class=\"lead\" style=\"margin-top:14px\">foi o placar na Câmara dos EUA, na segunda (21/12).</div><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>No Senado</h3><p>Passou no domingo (20/12), <b>sem nenhuma objeção</b>.</p></div><div class=\"card\">{{ic:cal}}<h3>O prazo</h3><p>Trump tem até <b>1º de janeiro</b> para sancionar ou vetar.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">lei</div>",
+   "corpo": "<div class=\"pill\">O que a lei faz</div><h2>Três travas na venda<br><span class=\"a\">de chips para a China.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:alert}}<h3>Proibição</h3><p>Barra a venda dos chips de IA <b>mais avançados</b>.</p></div><div class=\"card\">{{ic:search}}<h3>Rastreio</h3><p>Exige saber <b>onde o chip está</b>, contra contrabando.</p></div><div class=\"card\">{{ic:users}}<h3>Congresso</h3><p>Ganha mais poder sobre as <b>licenças</b>.</p></div></div><div class=\"call\">O texto também pressiona países aliados a adotar <b>os mesmos limites</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Congresso aprova</div></div><div class=\"stem\"></div><div class=\"node b\">Trump decide</div><div class=\"stem\"></div><div class=\"frow\"><div class=\"node\">Sanciona</div><div class=\"node\">Veta</div></div></div><div class=\"pill\">A posição de Trump</div><h2>Ele ainda não disse<br><span class=\"a\">o que vai fazer.</span></h2><div class=\"lead\">Trump afirmou que está analisando o texto. Disse que a lei pode provocar uma <b>guerra comercial com a China</b> e defendeu barrar só os chips de ponta da Nvidia.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:300px;opacity:.5\">Brasil</div>",
+   "corpo": "<div class=\"pill\">Onde entra o Brasil</div><h2>O país já precisa de<br><span class=\"a\">licença dos EUA.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">16</div><div class=\"t\"><small>16 de novembro</small>EUA publicam regra para <b>chips avançados de IA</b></div></div><div class=\"ev\"><div class=\"dot\">05</div><div class=\"t\"><small>Cinco países</small><b>Brasil</b>, Indonésia, Malásia, Singapura e Tailândia</div></div><div class=\"ev\"><div class=\"dot off\">90</div><div class=\"t\"><small>Prazo</small><b>90 dias</b> para data centers já afetados pedirem licença</div></div></div><div class=\"call\">Essa regra é de <b>novembro</b>. A lei nova trata da venda para a China.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">veto</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Um veto não encerra<br><span class=\"a\">o assunto.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Congresso novo</h3><p>Toma posse em <b>3 de janeiro</b> e pode votar o texto de novo ou derrubar o veto.</p></div><div class=\"card\">{{ic:globe}}<h3>Reação de fora</h3><p>A China promete <b>contramedidas</b> se a lei valer. Europeus também criticaram.</p></div></div><div class=\"call\">Para derrubar um veto, são precisos <b>dois terços</b> de cada Casa.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E no Brasil?</div><h2>O que isso <span class=\"a\">muda aqui.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:shield}}<h3>Data centers</h3><p>Dependem de <b>licença</b> para comprar chip.</p></div><div class=\"card\">{{ic:coin}}<h3>Investimento</h3><p>Projeto de IA fica <b>mais lento</b> e incerto.</p></div><div class=\"card\">{{ic:msg}}<h3>Você</h3><p>A IA que você usa roda <b>nesses chips</b>.</p></div></div><div class=\"call\">Os pedidos do Brasil são analisados <b>caso a caso</b> pelo governo americano.</div><div class=\"src\">FONTES: OLHAR DIGITAL · TECNOBLOG · DIARIO DE PERNAMBUCO · YAHOO NEWS</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>O Brasil depende demais da <span class=\"a\">tecnologia de fora?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
