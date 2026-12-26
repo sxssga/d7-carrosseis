@@ -1,0 +1,45 @@
+{
+ "slug": "2026-em-6-numeros",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">2026</div><div class=\"chip\" style=\"top:250px;right:96px\">Selic a 13,75%</div><div class=\"chip w\" style=\"top:470px;left:96px\">dólar perto de R$ 5,65</div>",
+   "corpo": "<h1>2026 em<br>6 números.<br><span class=\"a\">E o que cada um<br>fez com o seu bolso.</span></h1><div class=\"lead\">Juros, inflação, dólar, bolsa, petróleo e Bitcoin. <b>O resumo do ano</b> para quem não acompanhou o mercado todo dia.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">1 · Juros</div><div class=\"huge\">13,75%</div><div class=\"lead\" style=\"margin-top:14px\">ao ano. É a Selic, a taxa básica de juros do Brasil.</div><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Crédito mais caro</h3><p>Financiamento, empréstimo e cartão acompanham a Selic.</p></div><div class=\"card\">{{ic:coin}}<h3>Renda fixa paga mais</h3><p>Quem tem dinheiro guardado em renda fixa <b>ganha mais</b> com juro alto.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">preço</div>",
+   "corpo": "<div class=\"pill\">2 · Inflação</div><h2>A prévia da inflação<br>fechou o ano em <span class=\"a\">5,08%.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Acima do teto</h3><p>A meta é de <b>3%</b>, com tolerância até <b>4,5%</b>.</p></div><div class=\"card\">{{ic:cal}}<h3>Mais que em 2025</h3><p>No ano passado, o mesmo índice fechou em <b>4,41%</b>.</p></div></div><div class=\"call\">O índice é o <b>IPCA-15</b>, do IBGE. O número oficial do ano sai em janeiro.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">dólar</div>",
+   "corpo": "<div class=\"pill\">3 e 4 · Dólar e bolsa</div><h2>Os dois subiram. <span class=\"a\">Mas pouco.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>Dólar: perto de R$ 5,65</h3><p>Alta de cerca de <b>2,9%</b> no ano.</p></div><div class=\"card\">{{ic:coin}}<h3>Bolsa: perto de 167 mil pontos</h3><p>O Ibovespa subiu cerca de <b>3,6%</b> no ano.</p></div></div><div class=\"call\">A bolsa subiu <b>menos que a prévia da inflação</b>. Na prática, quem ficou só no índice perdeu poder de compra.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">barril</div>",
+   "corpo": "<div class=\"pill\">5 · Petróleo</div><h2>O barril subiu<br><span class=\"a\">quase 50% no ano.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>Perto de US$ 88</h3><p>É o preço do barril do tipo Brent, a referência mundial.</p></div><div class=\"card\">{{ic:globe}}<h3>O motivo</h3><p>As exportações do <b>Oriente Médio</b> sofreram interrupções ao longo do ano.</p></div></div><div class=\"call\">Petróleo caro pressiona <b>combustível e frete</b>. E o frete entra no preço de quase tudo.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">cripto</div>",
+   "corpo": "<div class=\"pill\">6 · Bitcoin</div><h2>O Bitcoin perdeu <span class=\"a\">quase metade do valor.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>De US$ 88 mil a US$ 48 mil</h3><p>É o caminho aproximado do preço entre janeiro e o Natal.</p></div><div class=\"card\">{{ic:alert}}<h3>O pior foi em dezembro</h3><p>O preço chegou perto de <b>US$ 40 mil</b> no começo do mês.</p></div></div><div class=\"call\">Foi o contrário do petróleo: <b>o ativo mais arriscado</b> foi o que mais caiu.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E no seu bolso?</div><h2>O que isso quer dizer<br><span class=\"a\">na vida real.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:alert}}<h3>Dívida</h3><p>Com juro alto, parcelar ficou caro.</p></div><div class=\"card\">{{ic:coin}}<h3>Mercado</h3><p>Os preços subiram acima da meta.</p></div><div class=\"card\">{{ic:shield}}<h3>Reserva</h3><p>A renda fixa pagou acima da inflação.</p></div></div><div class=\"call\">Dólar e bolsa são de <b>23/12</b>; petróleo e Bitcoin, de <b>24/12</b>. Ainda podem mudar até o fim do ano.</div><div class=\"src\">FONTES: IBGE · B3 · ISTOÉ · TIMES BRASIL · INFOMONEY · EXAME · CRYPTOTICKER</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Qual desses números<br><span class=\"a\">mais pesou<br>no seu 2026?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

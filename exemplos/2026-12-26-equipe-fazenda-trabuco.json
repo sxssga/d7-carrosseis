@@ -1,0 +1,45 @@
+{
+ "slug": "equipe-fazenda-trabuco",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">equipe</div><div class=\"chip\" style=\"top:250px;right:96px\">4 nomes novos</div><div class=\"chip w\" style=\"top:470px;left:96px\">assume em janeiro</div>",
+   "corpo": "<h1>Quem vai cuidar<br>do dinheiro do país<br>em 2027.<br><span class=\"a\">A Fazenda tem<br>equipe nova.</span></h1><div class=\"lead\">O futuro ministro <b>Luiz Carlos Trabuco</b> anunciou os nomes em 23/12. Veja quem é quem e o que cada cadeira decide.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">4</div><div class=\"lead\" style=\"margin-top:14px\">nomes novos no comando do Ministério da Fazenda.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Quando</h3><p>O anúncio foi em <b>23 de dezembro</b>. A equipe assume em <b>janeiro de 2027</b>.</p></div><div class=\"card\">{{ic:users}}<h3>De onde vêm</h3><p>Do governo, do mercado financeiro e da universidade.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">nomes</div>",
+   "corpo": "<div class=\"pill\">O anúncio</div><h2>Os quatro nomes<br><span class=\"a\">e as cadeiras.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">01</div><div class=\"t\"><small>Secretaria-Executiva</small><b>George Santoro</b>. É o número 2 do ministério</div></div><div class=\"ev\"><div class=\"dot\">02</div><div class=\"t\"><small>Tesouro Nacional</small><b>Felipe Salto</b>. Cuida do caixa e da dívida</div></div><div class=\"ev\"><div class=\"dot\">03</div><div class=\"t\"><small>Política Econômica</small><b>Samuel Pessôa</b>. Faz as projeções do governo</div></div><div class=\"ev\"><div class=\"dot\">04</div><div class=\"t\"><small>Reformas Econômicas</small><b>Laura Carvalho</b>. Propõe mudanças nas regras</div></div></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Gasto</div><div class=\"node\">Dívida</div><div class=\"node\">Imposto</div></div><div class=\"stem\"></div><div class=\"node b\">Juros e preços</div></div><div class=\"pill\">Por que importa</div><h2>O que a Fazenda decide <span class=\"a\">chega em você.</span></h2><div class=\"lead\"><b>Gasto:</b> quanto o governo pode gastar.<br><b>Dívida:</b> quanto ele pega emprestado e a que custo.<br><b>Imposto:</b> quem paga e quanto.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">perfil</div>",
+   "corpo": "<div class=\"pill\">De onde vem cada um</div><h2>Quatro currículos<br><span class=\"a\">bem diferentes.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>George Santoro</h3><p>Atual ministro dos Transportes. Foi secretário da Fazenda de Alagoas.</p></div><div class=\"card\">{{ic:search}}<h3>Felipe Salto</h3><p>Dirigiu a IFI, órgão do Senado que fiscaliza as contas públicas.</p></div><div class=\"card\">{{ic:coin}}<h3>Samuel Pessôa</h3><p>Pesquisador do FGV Ibre e do banco BTG Pactual.</p></div><div class=\"card\">{{ic:msg}}<h3>Laura Carvalho</h3><p>Professora de economia da USP.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">ainda</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Nome anunciado não é <span class=\"a\">medida anunciada.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Falta o plano</h3><p>A equipe ainda <b>não apresentou</b> nenhuma medida para 2027.</p></div><div class=\"card\">{{ic:search}}<h3>A dúvida</h3><p>Analistas ouvidos pela imprensa perguntam quanta <b>autonomia</b> a equipe terá.</p></div></div><div class=\"call\">Parte do time atual continua. <b>Robinson Barreirinhas</b> segue na Receita Federal.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E no seu bolso?</div><h2>O que acompanhar<br><span class=\"a\">a partir de janeiro.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>Juros</h3><p>A Selic está em 13,75% ao ano.</p></div><div class=\"card\">{{ic:globe}}<h3>Dólar</h3><p>Fechou a R$ 5,64 no dia do anúncio.</p></div><div class=\"card\">{{ic:cal}}<h3>Impostos</h3><p>Os novos começam em 1º de março.</p></div></div><div class=\"call\">No dia do anúncio, a bolsa subiu <b>0,63%</b> e o dólar caiu <b>0,10%</b>.</div><div class=\"src\">FONTES: EXAME · INFOMONEY · O POVO · ISTOÉ · CNN BRASIL · B3</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>O que a nova equipe<br>deveria <span class=\"a\">resolver primeiro?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
