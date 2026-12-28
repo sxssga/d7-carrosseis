@@ -1,0 +1,45 @@
+{
+ "slug": "eua-atacam-cuba",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">Cuba</div><div class=\"chip\" style=\"top:250px;right:96px\">28 de dezembro</div><div class=\"chip w\" style=\"top:470px;left:96px\">porto de Havana</div>",
+   "corpo": "<h1>Os EUA atacaram<br>Cuba. <span class=\"a\">O que se sabe<br>até agora.</span></h1><div class=\"lead\">Trump anunciou um ataque a instalações militares em Havana nesta segunda. <b>Entenda em 7 slides, sem torcida.</b></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">A hora</div><div class=\"huge\">4h</div><div class=\"lead\" style=\"margin-top:14px\">da madrugada desta segunda, 28, no horário de Brasília. Em Havana, eram <b>2h</b>.</div><div class=\"cards\"><div class=\"card\">{{ic:globe}}<h3>Onde</h3><p>Na região do <b>porto de Havana</b>, a capital de Cuba.</p></div><div class=\"card\">{{ic:msg}}<h3>Quem anunciou</h3><p>O próprio <b>Donald Trump</b>, em uma rede social.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:270px;opacity:.55\">Havana</div>",
+   "corpo": "<div class=\"pill\">Os alvos</div><h2>O que os EUA<br><span class=\"a\">dizem ter atingido.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Estaleiro naval</h3><p>Um estaleiro e uma <b>instalação militar</b> no porto.</p></div><div class=\"card\">{{ic:search}}<h3>Quatro armazéns</h3><p>Galpões de armazenamento <b>na mesma área</b>.</p></div></div><div class=\"call\">Cuba confirmou <b>um ferido</b> e um incêndio pequeno, já apagado.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">drones</div>",
+   "corpo": "<div class=\"pill\">O motivo alegado</div><h2>Duas versões<br><span class=\"a\">para o mesmo fato.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:shield}}<h3>O que Trump diz</h3><p>Que ali Cuba fabricava e testava <b>drones de ataque e mísseis</b> que ameaçavam os EUA.</p></div><div class=\"card\">{{ic:users}}<h3>O que Cuba diz</h3><p>Que <b>não é ameaça</b> a nenhum país e que a ação foi uma agressão injustificada.</p></div></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">2026</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>Um ano<br><span class=\"a\">de pressão.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">jan</div><div class=\"t\"><small>Janeiro</small>Os EUA capturam Nicolás Maduro, na Venezuela, e passam a <b>travar o petróleo</b> que ia para Cuba</div></div><div class=\"ev\"><div class=\"dot\">ano</div><div class=\"t\"><small>Ao longo de 2026</small>Falta combustível na ilha. Os <b>apagões</b> viram rotina</div></div><div class=\"ev\"><div class=\"dot\">28</div><div class=\"t\"><small>28 de dezembro</small>Trump anuncia o <b>ataque a Havana</b></div></div><div class=\"ev\"><div class=\"dot off\">?</div><div class=\"t\"><small>Próximo passo</small>Depende de Cuba reagir ou não</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">mundo</div>",
+   "corpo": "<div class=\"pill\">As reações</div><h2>Como o mundo<br><span class=\"a\">respondeu.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:users}}<h3>Cuba</h3><p>Condenou e disse ter direito de se defender.</p></div><div class=\"card\">{{ic:globe}}<h3>Brasil</h3><p>O Itamaraty condenou e pediu o fim das hostilidades.</p></div><div class=\"card\">{{ic:msg}}<h3>Rússia e Irã</h3><p>Também condenaram o ataque.</p></div></div><div class=\"call\">O governo dos EUA trata a ação como defesa da própria segurança.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">agora</div>",
+   "corpo": "<div class=\"pill\">E agora</div><h2>O que pode<br><span class=\"a\">acontecer.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Sem novo ataque previsto</h3><p>Trump disse que <b>não prevê outros bombardeios</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>Com uma condição</h3><p>Se Cuba reagir, ele promete uma <b>resposta muito mais forte</b>.</p></div></div><div class=\"call\">Cuba levou o caso à ONU. Até a publicação, não havia resposta militar.</div><div class=\"src\">FONTES: EXAME · MONEY TIMES · GAZETA DO POVO · ESTADO DE MINAS · NEOFEED</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você acha que<br>esse conflito<br><span class=\"a\">vai crescer?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
