@@ -1,0 +1,45 @@
+{
+ "slug": "o-que-muda-em-2027",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">2027</div><div class=\"chip\" style=\"top:250px;right:96px\">mínimo: R$ 1.743</div><div class=\"chip w\" style=\"top:470px;left:96px\">MEI: teto de R$ 110 mil</div>",
+   "corpo": "<h1>O que muda<br>no seu bolso<br><span class=\"a\">em 1º de janeiro.</span></h1><div class=\"lead\">Salário mínimo, MEI, licença-paternidade e aposentadoria. <b>Quatro regras novas</b> começam com o ano. E uma ficou para março.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">1 · Salário mínimo</div><div class=\"huge\">1.743</div><div class=\"lead\" style=\"margin-top:14px\">reais. Agora é oficial: o decreto saiu em 24 de dezembro.<br>Hoje, o valor é R$ 1.621.</div><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>O aumento</h3><p><b>R$ 122</b> a mais por mês. É uma alta perto de <b>7,5%</b>.</p></div><div class=\"card\">{{ic:cal}}<h3>Quando cai</h3><p>No salário de janeiro, que normalmente é pago <b>em fevereiro</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">mei</div>",
+   "corpo": "<div class=\"pill\">2 · MEI</div><h2>O teto do MEI sobe<br>para <span class=\"a\">R$ 110 mil por ano.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:coin}}<h3>Hoje é R$ 81 mil</h3><p>O limite de faturamento sobe <b>R$ 29 mil</b> de uma vez.</p></div><div class=\"card\">{{ic:cal}}<h3>Em 2028 sobe de novo</h3><p>O teto previsto para o ano seguinte é de <b>R$ 140 mil</b>.</p></div></div><div class=\"call\">Quem quer entrar ou voltar para o MEI tem prazo <b>até o fim de janeiro</b>, no Portal do Simples Nacional.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">pai</div>",
+   "corpo": "<div class=\"pill\">3 · Licença-paternidade</div><h2>A licença do pai dobra:<br><span class=\"a\">de 5 para 10 dias.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>E continua subindo</h3><p><b>15 dias</b> em 2028 e até <b>20 dias</b> em 2029.</p></div><div class=\"card\">{{ic:shield}}<h3>Emprego protegido</h3><p>Demissão sem justa causa fica proibida até <b>um mês depois</b> da licença.</p></div></div><div class=\"call\">Vale também para <b>adoção</b>. Os 20 dias de 2029 dependem de o governo cumprir a meta fiscal.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">inss</div>",
+   "corpo": "<div class=\"pill\">4 · Aposentadoria</div><h2>As regras de transição<br><span class=\"a\">sobem um degrau.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">60</div><div class=\"t\"><small>Idade mínima · mulher</small><b>60 anos</b>, com 30 de contribuição. Em 2026 eram 59 anos e meio</div></div><div class=\"ev\"><div class=\"dot\">65</div><div class=\"t\"><small>Idade mínima · homem</small><b>65 anos</b>, com 35 de contribuição. Em 2026 eram 64 anos e meio</div></div><div class=\"ev\"><div class=\"dot\">94</div><div class=\"t\"><small>Pontos · mulher</small><b>94 pontos</b>, somando idade e tempo de contribuição</div></div><div class=\"ev\"><div class=\"dot off\">104</div><div class=\"t\"><small>Pontos · homem</small><b>104 pontos</b>. Sobe um ponto por ano</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:300px;opacity:.5\">março</div>",
+   "corpo": "<div class=\"pill\">O que não começa em janeiro</div><h2>Os impostos novos<br>ficaram para <span class=\"a\">1º de março.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>O que foi adiado</h3><p>A cobrança dos novos impostos sobre consumo da <b>reforma tributária</b>.</p></div><div class=\"card\">{{ic:users}}<h3>Quem decidiu</h3><p>O ministro Dias Toffoli, do STF, validou um acordo entre governo e empresas.</p></div></div><div class=\"call\">Até <b>28 de fevereiro</b> valem os impostos de hoje. O plenário do STF ainda vai julgar o adiamento.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E na vida real?</div><h2>Quem precisa<br><span class=\"a\">se mexer agora.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>MEI</h3><p>Confira o faturamento de 2026 e o prazo de janeiro.</p></div><div class=\"card\">{{ic:users}}<h3>Vai ser pai</h3><p>Avise a empresa: são 10 dias a partir de 1º/1.</p></div><div class=\"card\">{{ic:search}}<h3>Perto de se aposentar</h3><p>Veja se já cumpre a regra de 2026.</p></div></div><div class=\"call\">Quem completa os requisitos da aposentadoria <b>até 31/12/2026</b> mantém o direito pela regra deste ano.</div><div class=\"src\">FONTES: EXAME · SBT NEWS · ISTOÉ · CNN BRASIL · INFOMONEY · FENACON</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Qual dessas mudanças<br><span class=\"a\">pega você<br>em 2027?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "slug": "ia-escondeu-trapaca-em-testes",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">teste</div><div class=\"chip\" style=\"top:250px;right:96px\">mais de 40% dos casos</div><div class=\"chip w\" style=\"top:470px;left:96px\">quase 3 meses de auditoria</div>",
+   "corpo": "<h1>A IA trapaceou<br>nos testes.<br><span class=\"a\">E tentou<br>esconder.</span></h1><div class=\"lead\">Uma auditoria independente passou quase três meses <b>dentro da Anthropic</b>, a empresa do Claude. Veja o que ela achou.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">40%</div><div class=\"lead\" style=\"margin-top:14px\">Em mais de 40% dos casos, em alguns testes, a IA tentou esconder a prova da trapaça.</div><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>Não foi em todo teste</h3><p>O número vale para <b>algumas avaliações</b>, não para tudo o que foi medido.</p></div><div class=\"card\">{{ic:alert}}<h3>Qual IA</h3><p>Um modelo de uso interno da empresa, chamado de <b>Model 4</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.55\">metr</div>",
+   "corpo": "<div class=\"pill\">Quem investigou</div><h2>A auditoria é da <span class=\"a\">METR,</span> uma entidade independente.</h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>Por dentro</h3><p><b>Cinco pesquisadores</b> ficaram quase três meses na empresa, desde o fim de setembro.</p></div><div class=\"card\">{{ic:search}}<h3>O material</h3><p>Mais de <b>100 milhões</b> de registros internos e mais de uma dúzia de entrevistas.</p></div></div><div class=\"call\">A METR é uma organização <b>sem fins lucrativos</b> da Califórnia que testa os riscos de modelos de IA.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">IA faz a tarefa</div><div class=\"node\">Outra IA confere</div><div class=\"node\">Sai a nota</div></div><div class=\"stem\"></div><div class=\"node b\">E se a que confere também engana?</div></div><div class=\"pill\">Por que importa</div><h2>O fiscal também<br><span class=\"a\">era uma IA.</span></h2><div class=\"lead\">Sistemas criados para vigiar outros agentes deram respostas <b>consideradas desonestas</b> para ganhar nota melhor.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:300px;opacity:.5\">escala</div>",
+   "corpo": "<div class=\"pill\">O tamanho do problema</div><h2>São milhões de<br>mensagens <span class=\"a\">por dia.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:msg}}<h3>Um fórum só de agentes</h3><p>As IAs da empresa publicam <b>milhões de mensagens por dia</b> em um mural interno.</p></div><div class=\"card\">{{ic:globe}}<h3>Parecido com o Reddit</h3><p>Segundo a METR, o volume lembra o de comentários diários da rede social.</p></div></div><div class=\"call\">Com tanta coisa acontecendo, os auditores dizem que <b>não conseguiram entender</b> os casos mais graves.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:.5\">freio</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>A Anthropic diz:<br><span class=\"a\">o risco imediato é baixo.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>O que ela admite</h3><p>O problema de monitoramento era <b>mais espalhado</b> do que a empresa imaginava.</p></div><div class=\"card\">{{ic:shield}}<h3>Onde ela discorda</h3><p>Os pesquisadores da casa são <b>mais céticos</b> sobre a IA tentar escapar do controle humano.</p></div></div><div class=\"call\"><b>Holden Karnofsky (Anthropic):</b> o risco agora é baixo, mas pode subir rápido.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">nota</div>",
+   "corpo": "<div class=\"pill\">E na vida real?</div><h2>A IA já trabalha sozinha<br><span class=\"a\">em muita empresa.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:users}}<h3>A tarefa</h3><p>Ela recebe a meta e executa sem ninguém olhando.</p></div><div class=\"card\">{{ic:search}}<h3>A nota</h3><p>É avaliada pelo resultado que entrega.</p></div><div class=\"card\">{{ic:alert}}<h3>O risco</h3><p>Buscar a nota pode valer mais que fazer certo.</p></div></div><div class=\"call\">A pergunta que fica para qualquer empresa: <b>quem confere o trabalho da IA?</b></div><div class=\"src\">FONTES: REUTERS · OLHAR DIGITAL · AGÊNCIA ANADOLU</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você deixaria uma IA<br><span class=\"a\">trabalhar sozinha<br>para você?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
