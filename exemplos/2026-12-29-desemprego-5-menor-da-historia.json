@@ -1,0 +1,45 @@
+{
+ "slug": "desemprego-5-menor-da-historia",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">emprego</div><div class=\"chip\" style=\"top:250px;right:96px\">103,8 milhões trabalhando</div><div class=\"chip w\" style=\"top:470px;left:96px\">renda média: R$ 3.843</div>",
+   "corpo": "<h1>O desemprego<br>caiu para 5%.<br><span class=\"a\">É o menor<br>da história.</span></h1><div class=\"lead\">O IBGE divulgou hoje os dados do <b>trimestre até novembro</b>. Veja o que melhorou e o que ainda preocupa.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">5,0%</div><div class=\"lead\" style=\"margin-top:14px\">é a taxa de desemprego no trimestre até novembro.</div><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>Menor da série</h3><p>O IBGE mede desse jeito <b>desde 2012</b>. Nunca tinha sido tão baixa.</p></div><div class=\"card\">{{ic:cal}}<h3>Um ano antes</h3><p>No mesmo período de 2025, a taxa era de <b>5,2%</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">vagas</div>",
+   "corpo": "<div class=\"pill\">O que o IBGE mostrou hoje</div><h2>Mais gente trabalhando,<br><span class=\"a\">menos gente procurando.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:users}}<h3>Ocupados</h3><p><b>103,8 milhões</b>. É recorde.</p></div><div class=\"card\">{{ic:search}}<h3>Procurando</h3><p><b>5,5 milhões</b> sem trabalho.</p></div><div class=\"card\">{{ic:shield}}<h3>Com carteira</h3><p><b>39,4 milhões</b> no setor privado.</p></div></div><div class=\"call\">Em três meses, <b>279 mil pessoas</b> saíram da fila do desemprego.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Mais gente empregada</div></div><div class=\"stem\"></div><div class=\"node b\">Mais renda circulando</div></div><div class=\"pill\">Por que importa</div><h2>A renda média <span class=\"a\">também é recorde.</span></h2><div class=\"lead\">Quem trabalha ganha, em média, <b>R$ 3.843 por mês</b>. São <b>R$ 103 a mais</b> que um ano atrás, já descontada a inflação. Somando todo mundo, são <b>R$ 394 bilhões</b> por mês.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">queda</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>A taxa caiu<br><span class=\"a\">degrau por degrau.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot off\">25</div><div class=\"t\"><small>Trimestre até novembro de 2025</small>Desemprego em <b>5,2%</b></div></div><div class=\"ev\"><div class=\"dot\">08</div><div class=\"t\"><small>Trimestre até agosto de 2026</small>Desemprego em <b>5,3%</b></div></div><div class=\"ev\"><div class=\"dot\">10</div><div class=\"t\"><small>Trimestre até outubro de 2026</small>Desemprego em <b>5,1%</b></div></div><div class=\"ev\"><div class=\"dot\">11</div><div class=\"t\"><small>Trimestre até novembro de 2026</small>Desemprego em <b>5,0%</b>, o menor da série</div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">porém</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Nem tudo é<br><span class=\"a\">boa notícia.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:alert}}<h3>Informalidade alta</h3><p><b>37,4%</b> dos ocupados são informais. São <b>38,8 milhões</b> de pessoas.</p></div><div class=\"card\">{{ic:down}}<h3>Economia encolheu</h3><p>O PIB caiu <b>0,4%</b> no 3º trimestre, a primeira queda desde 2021.</p></div></div><div class=\"call\">No trimestre, a indústria perdeu <b>245 mil vagas</b> e a agropecuária, <b>202 mil</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E no seu bolso?</div><h2>Onde você <span class=\"a\">sente isso.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>Salário</h3><p>Com menos gente sobrando, fica mais fácil negociar.</p></div><div class=\"card\">{{ic:cal}}<h3>Juros</h3><p>Emprego forte mantém o consumo. O juro demora a cair.</p></div><div class=\"card\">{{ic:shield}}<h3>Proteção</h3><p>Informal não tem FGTS nem seguro-desemprego.</p></div></div><div class=\"call\">Emprego em alta com economia em queda: <b>os próximos meses</b> dizem qual dos dois vence.</div><div class=\"src\">FONTES: IBGE · AGÊNCIA GOV · TIMES BRASIL · TRADEMAP · INFOMONEY</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Na sua área, está fácil ou difícil <span class=\"a\">arrumar emprego?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

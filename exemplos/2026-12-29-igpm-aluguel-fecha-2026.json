@@ -1,0 +1,45 @@
+{
+ "slug": "igpm-aluguel-fecha-2026",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">aluguel</div><div class=\"chip\" style=\"top:250px;right:96px\">0,43% em dezembro</div><div class=\"chip w\" style=\"top:470px;left:96px\">em 2025: -1,05%</div>",
+   "corpo": "<h1>A inflação do aluguel<br>fechou 2026 em 6,73%.<br><span class=\"a\">Seu aluguel pode<br>subir em janeiro.</span></h1><div class=\"lead\">A FGV divulgou hoje o <b>IGP-M de dezembro</b>. Veja quanto isso dá em reais e o que fazer.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O número</div><div class=\"huge\">6,73%</div><div class=\"lead\" style=\"margin-top:14px\">é quanto o IGP-M subiu em 2026.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Virou o jogo</h3><p>Em 2025, o índice tinha <b>caído 1,05%</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>Acima da inflação</h3><p>A prévia da inflação oficial fechou o ano em <b>5,08%</b>.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.55\">mês</div>",
+   "corpo": "<div class=\"pill\">O que saiu hoje</div><h2>Em dezembro, subiu 0,43%.<br><span class=\"a\">Em novembro, 1,24%.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:globe}}<h3>Atacado</h3><p>Alta de <b>0,37%</b>. Pesa 60% do índice.</p></div><div class=\"card\">{{ic:coin}}<h3>Consumidor</h3><p>Alta de <b>0,74%</b>. Pesa 30%.</p></div><div class=\"card\">{{ic:shield}}<h3>Construção</h3><p>Alta de <b>0,22%</b>. Pesa 10%.</p></div></div><div class=\"call\">No consumidor, pesaram <b>conta de luz, passagem aérea</b> e alimentos.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Seu contrato</div><div class=\"node\">Mês de aniversário</div><div class=\"node\">IGP-M de 12 meses</div></div><div class=\"stem\"></div><div class=\"node b\">Novo valor do aluguel</div></div><div class=\"pill\">Por que importa</div><h2>Muito contrato usa o IGP-M <span class=\"a\">para o reajuste.</span></h2><div class=\"lead\">O aluguel é corrigido <b>uma vez por ano</b>, no mês em que o contrato faz aniversário. Se o seu é em <b>janeiro</b> e o índice é o IGP-M, o reajuste pode chegar a <b>6,73%</b>.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">conta</div>",
+   "corpo": "<div class=\"pill\">A conta</div><h2>Quanto fica <span class=\"a\">em reais.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">01</div><div class=\"t\"><small>Aluguel de R$ 1.500</small>Vai para <b>R$ 1.600,95</b></div></div><div class=\"ev\"><div class=\"dot\">02</div><div class=\"t\"><small>Aluguel de R$ 2.000</small>Vai para <b>R$ 2.134,60</b></div></div><div class=\"ev\"><div class=\"dot\">03</div><div class=\"t\"><small>Aluguel de R$ 3.000</small>Vai para <b>R$ 3.201,90</b></div></div></div><div class=\"call\">Num aluguel de R$ 2.000, são <b>R$ 134,60 a mais por mês</b>. Em um ano, R$ 1.615.</div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O outro lado</div><h2>Nem todo aluguel<br><span class=\"a\">sobe 6,73%.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>Vale o contrato</h3><p>Se o índice escrito for o <b>IPCA</b>, o reajuste é outro.</p></div><div class=\"card\">{{ic:cal}}<h3>Só no aniversário</h3><p>Contrato que vence em outro mês usa o IGP-M <b>daquele mês</b>.</p></div></div><div class=\"call\">O índice <b>perdeu força</b> em dezembro: 0,43%, contra 1,24% em novembro.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">E no seu bolso?</div><h2>O que fazer <span class=\"a\">antes do boleto.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:search}}<h3>Leia</h3><p>Veja no contrato o índice e o mês do reajuste.</p></div><div class=\"card\">{{ic:coin}}<h3>Calcule</h3><p>Multiplique o aluguel por <b>1,0673</b>.</p></div><div class=\"card\">{{ic:msg}}<h3>Negocie</h3><p>Peça um reajuste menor ou a troca pelo IPCA.</p></div></div><div class=\"call\">O reajuste é o <b>máximo</b> do contrato. Proprietário e inquilino podem combinar menos.</div><div class=\"src\">FONTES: FGV · ISTOÉ DINHEIRO · SPACEMONEY · BRASIL 247 · IBGE</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Seu aluguel vai subir<br><span class=\"a\">em janeiro?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
