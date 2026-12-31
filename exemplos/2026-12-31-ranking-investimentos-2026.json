@@ -1,0 +1,45 @@
+{
+ "slug": "ranking-investimentos-2026",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">ranking</div><div class=\"chip\" style=\"top:250px;right:96px\">CDI perto de 14%</div><div class=\"chip w\" style=\"top:470px;left:96px\">Bitcoin -42%</div>",
+   "corpo": "<h1>O ranking dos<br>investimentos de 2026.<br><span class=\"a\">O campeão foi o<br>mais sem graça.</span></h1><div class=\"lead\">Quem ganhou e quem perdeu entre <b>13 tipos de investimento</b>, com os números finais do ano.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">1º lugar · CDI</div><div class=\"huge\">14%</div><div class=\"lead\" style=\"margin-top:14px\">ou bem perto disso. É o que o CDI rendeu em 2026.</div><div class=\"cards\"><div class=\"card\">{{ic:search}}<h3>O que é o CDI</h3><p>É a taxa que anda colada na Selic. Serve de base para <b>Tesouro Selic e CDBs</b>.</p></div><div class=\"card\">{{ic:coin}}<h3>Juro alto o ano todo</h3><p>A Selic termina 2026 em <b>13,75% ao ano</b>. Quem emprestou dinheiro, ganhou.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:0.55\">pódio</div>",
+   "corpo": "<div class=\"pill\">O pódio</div><h2>Os três que <span class=\"a\">mais renderam.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>1º CDI</h3><p>Perto de <b>14%</b>. A renda fixa mais simples.</p></div><div class=\"card\">{{ic:shield}}<h3>2º Títulos públicos</h3><p>Perto de <b>13,8%</b>, na média dos títulos do governo.</p></div><div class=\"card\">{{ic:globe}}<h3>3º BDRs</h3><p><b>10,77%</b>. Ações de fora negociadas aqui.</p></div></div><div class=\"call\">Os dois primeiros lugares são de <b>renda fixa</b>. A bolsa brasileira só aparece em 6º.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:0.5\">meio</div>",
+   "corpo": "<div class=\"pill\">Do 4º ao 8º</div><h2>O meio <span class=\"a\">da tabela.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">04</div><div class=\"t\"><small>Fundos multimercados</small>Renderam <b>8,32%</b></div></div><div class=\"ev\"><div class=\"dot\">05</div><div class=\"t\"><small>Poupança</small>Rendeu <b>8,29%</b></div></div><div class=\"ev\"><div class=\"dot\">06</div><div class=\"t\"><small>Ibovespa · a bolsa brasileira</small>Subiu <b>4,33%</b></div></div><div class=\"ev\"><div class=\"dot off\">7·8</div><div class=\"t\"><small>Dólar e ações de dividendos</small><b>3,17%</b> e <b>3,08%</b></div></div></div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:0.5;left:40px\">queda</div>",
+   "corpo": "<div class=\"pill\">Do 9º ao 13º</div><h2>Cinco fecharam o ano <span class=\"a\">no vermelho.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">09</div><div class=\"t\"><small>Fundos imobiliários</small>Caíram <b>3,97%</b></div></div><div class=\"ev\"><div class=\"dot\">10</div><div class=\"t\"><small>Euro</small>Caiu <b>6,81%</b></div></div><div class=\"ev\"><div class=\"dot\">11</div><div class=\"t\"><small>Small caps · empresas menores da bolsa</small>Caíram <b>12,52%</b></div></div><div class=\"ev\"><div class=\"dot\">12</div><div class=\"t\"><small>Ouro</small>Caiu <b>19,46%</b></div></div><div class=\"ev\"><div class=\"dot off\">13</div><div class=\"t\"><small>Bitcoin · último lugar</small>Caiu <b>42,17%</b></div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:0.5\">calma</div>",
+   "corpo": "<div class=\"pill\">O contraponto</div><h2>O campeão de um ano <span class=\"a\">pode ser o lanterna do outro.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:down}}<h3>O ouro prova isso</h3><p>Foi o <b>campeão de 2025</b>. Em 2026, caiu 19,46% e ficou em penúltimo.</p></div><div class=\"card\">{{ic:alert}}<h3>O CDI depende do juro</h3><p>Se a Selic cai, ele rende menos. O mercado espera <b>12,75%</b> no fim de 2027.</p></div></div><div class=\"call\">Os números são <b>brutos</b>: sem descontar imposto nem taxas.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:0.5;left:40px\">bolso</div>",
+   "corpo": "<div class=\"pill\">No seu bolso</div><h2>O que conta é <span class=\"a\">ganhar da inflação.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>A régua do ano</h3><p>A prévia da inflação fechou 2026 em <b>5,08%</b>. Abaixo disso, o dinheiro perdeu valor.</p></div><div class=\"card\">{{ic:users}}<h3>Quem passou da régua</h3><p>Só os <b>cinco primeiros</b> do ranking, da renda fixa à poupança.</p></div></div><div class=\"call\">A bolsa subiu <b>4,33%</b>: ficou no azul, mas abaixo da inflação.</div><div class=\"src\">FONTES: ELOS AYTA · CNN BRASIL · INFOMONEY · IBGE · BOLETIM FOCUS</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Onde o seu dinheiro <span class=\"a\">ficou em 2026?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}

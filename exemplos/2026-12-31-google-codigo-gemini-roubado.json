@@ -1,0 +1,45 @@
+{
+ "slug": "google-codigo-gemini-roubado",
+ "slides": [
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:150px;font-size:330px\">gemini</div><div class=\"chip\" style=\"top:250px;right:96px\">24 e 25 de dezembro</div><div class=\"chip w\" style=\"top:470px;left:96px\">2 modelos Gemini 4</div>",
+   "corpo": "<h1>Roubaram o código<br>da IA mais nova<br>do Google.<br><span class=\"a\">Em pleno Natal.</span></h1><div class=\"lead\">A empresa confirmou a invasão. E a pergunta mais importante <b>segue sem resposta</b>.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"pill\">O que foi levado</div><div class=\"huge\">2</div><div class=\"lead\" style=\"margin-top:14px\">modelos tiveram código copiado: <b>Gemini 4 Hydrogen</b> e <b>Gemini 4 Carbon</b>.</div><div class=\"cards\"><div class=\"card\">{{ic:cal}}<h3>Véspera e dia de Natal</h3><p>A invasão aconteceu em <b>24 e 25 de dezembro</b>.</p></div><div class=\"card\">{{ic:alert}}<h3>Aviso oficial</h3><p>A Alphabet, dona do Google, comunicou o caso à <b>SEC</b>, que fiscaliza o mercado dos EUA.</p></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:0.55\">senha</div>",
+   "corpo": "<div class=\"pill\">Como entraram</div><h2>A porta foi a <span class=\"a\">credencial de um funcionário.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:users}}<h3>O acesso</h3><p>Segundo o Google, o invasor explorou uma falha ligada ao <b>login de um funcionário</b>.</p></div><div class=\"card\">{{ic:globe}}<h3>O alvo</h3><p>Um <b>ambiente de testes</b> na nuvem, separado dos produtos.</p></div></div><div class=\"call\">A segurança <b>bloqueou o acesso</b>. Mas o código já tinha sido copiado.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "",
+   "corpo": "<div class=\"flow\"><div class=\"frow\"><div class=\"node\">Código</div><div class=\"node\">Dados de treino</div><div class=\"node\">Pesos</div></div><div class=\"stem\"></div><div class=\"node b\">Um modelo de IA</div></div><div class=\"pill\">A pergunta sem resposta</div><h2>O Google não disse se <span class=\"a\">os pesos foram levados.</span></h2><div class=\"lead\">Os pesos são o <b>“cérebro” já treinado</b> do modelo. O comunicado fala só em cópias de código.</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:310px;opacity:0.5\">7 dias</div>",
+   "corpo": "<div class=\"pill\">A linha do tempo</div><h2>Do Natal ao <span class=\"a\">FBI.</span></h2><div class=\"tl\"><div class=\"ev\"><div class=\"dot\">24</div><div class=\"t\"><small>24 e 25 de dezembro</small>Invasor copia código de dois modelos Gemini 4</div></div><div class=\"ev\"><div class=\"dot\">29</div><div class=\"t\"><small>29 de dezembro</small>Alphabet assina o comunicado à <b>SEC</b></div></div><div class=\"ev\"><div class=\"dot\">30</div><div class=\"t\"><small>30 de dezembro</small><b>FBI</b> investiga o caso, segundo o Financial Times</div></div><div class=\"ev\"><div class=\"dot off\">31</div><div class=\"t\"><small>Hoje</small>Autor <b>ainda não identificado</b></div></div></div>"
+  },
+  {
+   "fundo": "g3",
+   "extra": "<div class=\"ghost\" style=\"top:120px;font-size:330px;opacity:0.5\">limite</div>",
+   "corpo": "<div class=\"pill\">O que o Google diz</div><h2>Segundo a empresa, <span class=\"a\">parou no código.</span></h2><div class=\"cards\"><div class=\"card\">{{ic:shield}}<h3>Dados preservados</h3><p>Sem sinal de acesso a dados de <b>clientes, usuários ou de treinamento</b>.</p></div><div class=\"card\">{{ic:search}}<h3>Modelos intactos</h3><p>Sem sinal de adulteração. Os produtos seguem <b>funcionando normalmente</b>.</p></div></div><div class=\"call\">Também não há indício de acesso a <b>outros modelos</b>, inclusive os que ainda não foram lançados.</div>"
+  },
+  {
+   "fundo": "g2",
+   "extra": "<div class=\"ghost\" style=\"top:130px;font-size:330px;opacity:0.5;left:40px\">alvo</div>",
+   "corpo": "<div class=\"pill\">Por que isso chega em você</div><h2>A IA virou o cofre <span class=\"a\">das empresas.</span></h2><div class=\"cards c3\"><div class=\"card\">{{ic:coin}}<h3>Vale muito</h3><p>Um modelo de ponta leva anos e muito dinheiro.</p></div><div class=\"card\">{{ic:users}}<h3>Um login</h3><p>Uma única credencial abriu a porta.</p></div><div class=\"card\">{{ic:shield}}<h3>Para você</h3><p>Senha única e verificação em duas etapas.</p></div></div><div class=\"call\">Se aconteceu com o Google, <b>pode acontecer com qualquer empresa</b> que guarda os seus dados.</div><div class=\"src\">FONTES: ALPHABET (COMUNICADO 8-K À SEC) · IMASTERS · FINANCIAL TIMES</div>"
+  },
+  {
+   "fundo": "g1",
+   "extra": "<div class=\"ghost\" style=\"top:140px;font-size:560px;left:40px\">d7</div>",
+   "corpo": "<div class=\"pill\">Sua vez</div><h1>Você confia os seus dados <span class=\"a\">a uma IA?</span></h1><div class=\"btn\">Comenta aqui embaixo</div><div class=\"tag\">Segue a D7. O mundo está mudando. A minoria estará preparada.</div>"
+  }
+ ]
+}
